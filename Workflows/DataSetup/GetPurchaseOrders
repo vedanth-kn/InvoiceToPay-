@@ -1,5 +1,5 @@
 {
-  "folderId": "MwEEoivdeUZSjxrDlFLNE",
+  "folderId": "IWqMOKlTdKLuVwZOWWJse",
   "appId": "OWRuzwnpbdpZSGJTxyfyG",
   "id": "vBguOcHJBUbgqxOsHtijf",
   "name": "GetPurchaseOrders",
@@ -269,7 +269,7 @@
     }
   },
   "config": {
-    "name": "New Workflow"
+    "name": "GetPurchaseOrders"
   },
   "workflowName": "GetPurchaseOrders",
   "__tableMetadata": [

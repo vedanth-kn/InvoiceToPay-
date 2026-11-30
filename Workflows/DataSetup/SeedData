@@ -1,5 +1,5 @@
 {
-  "folderId": "MwEEoivdeUZSjxrDlFLNE",
+  "folderId": "IWqMOKlTdKLuVwZOWWJse",
   "appId": "OWRuzwnpbdpZSGJTxyfyG",
   "id": "dFnISsmwACNYAcViAqdgb",
   "name": "SeedData",
@@ -407,7 +407,7 @@
     }
   },
   "config": {
-    "name": "New Workflow"
+    "name": "SeedData"
   },
   "workflowName": "SeedData",
   "__tableMetadata": [

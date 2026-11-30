@@ -1,6 +1,8 @@
 {
-  "id": "CQDDYydEqLkZIqwFibyFa",
+  "id": "awLSkXiZzhfWeqawugCCo",
   "name": "ErpPayableRequest",
+  "appId": "OWRuzwnpbdpZSGJTxyfyG",
+  "folderId": "jJznXKGmyiWLRVKxbwoAe",
   "content": {
     "type": "json-schema",
     "destination": "source",
@@ -9,6 +11,13 @@
       "title": "ErpPayableRequest",
       "type": "object",
       "properties": {
+        "title": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            "ErpPayableRequest"
+          ]
+        },
         "type": {
           "type": "string",
           "default": "",
@@ -19,7 +28,7 @@
         "properties": {
           "type": "object",
           "properties": {
-            "ledgerId": {
+            "invoiceId": {
               "type": "object",
               "properties": {
                 "type": {
@@ -34,7 +43,7 @@
                 "type"
               ]
             },
-            "status": {
+            "vendorId": {
               "type": "object",
               "properties": {
                 "type": {
@@ -49,7 +58,22 @@
                 "type"
               ]
             },
-            "postedAt": {
+            "amount": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "number"
+                  ]
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "currency": {
               "type": "object",
               "properties": {
                 "type": {
@@ -66,13 +90,15 @@
             }
           },
           "required": [
-            "ledgerId",
-            "status",
-            "postedAt"
+            "invoiceId",
+            "vendorId",
+            "amount",
+            "currency"
           ]
         }
       },
       "required": [
+        "title",
         "type",
         "properties"
       ]
@@ -80,8 +106,6 @@
     "name": "ErpPayableRequest",
     "schemaSource": "file"
   },
-  "appId": "OWRuzwnpbdpZSGJTxyfyG",
-  "folderId": "zjCOeENMKPJTTHZTvlbeT",
   "itemType": "appSchemas",
   "gitEnabled": true
 }

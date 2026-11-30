@@ -1,0 +1,87 @@
+{
+  "id": "CQDDYydEqLkZIqwFibyFa",
+  "name": "ErpPayableResponse",
+  "content": {
+    "type": "json-schema",
+    "destination": "source",
+    "schemaSource": "file",
+    "name": "ErpPayableResponse",
+    "content": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "ErpPayableResponse",
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            "object"
+          ]
+        },
+        "properties": {
+          "type": "object",
+          "properties": {
+            "ledgerId": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ]
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "status": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ]
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "postedAt": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ]
+                }
+              },
+              "required": [
+                "type"
+              ]
+            }
+          },
+          "required": [
+            "ledgerId",
+            "status",
+            "postedAt"
+          ]
+        }
+      },
+      "required": [
+        "type",
+        "properties"
+      ]
+    }
+  },
+  "appId": "OWRuzwnpbdpZSGJTxyfyG",
+  "folderId": "zjCOeENMKPJTTHZTvlbeT",
+  "itemType": "appSchemas",
+  "gitEnabled": true
+}
