@@ -1,0 +1,351 @@
+{
+  "id": "GopWSXtIekzBzGpaNIwUP",
+  "name": "SeedData",
+  "workflowName": "SeedData",
+  "itemType": "workflow",
+  "appId": "gqFVXUlFhEIechrCmEhYY",
+  "folderId": "VsAjcRUVuDPFreSVanYbF",
+  "type": "ORCHESTRATION",
+  "version": "0.0.1",
+  "steps": [
+    {
+      "id": "GaXRQrWbThEYDdlRbgFGm",
+      "stepName": "ap_purchase_orders_upsert",
+      "stepType": "SIMPLE",
+      "icon": "",
+      "indicator": "",
+      "description": "",
+      "deletable": true,
+      "config": {
+        "activityName": "DataTableUpsert",
+        "activityGroup": "DataTables",
+        "activityType": "SIMPLE",
+        "name": "ap_purchase_orders_upsert",
+        "description": "",
+        "dataTable": "dt:{\"id\":\"rpXGYVAdLSJAEzZOcvoXZ\",\"name\":\"ap_purchase_orders\"}",
+        "ttl": 30,
+        "output": "",
+        "isCustomType": true,
+        "activityStatus": "APPROVED",
+        "config.name": "ap_purchase_orders_upsert",
+        "sourceSchemas": [
+          "yofILGITUPFOeIdXziURJ",
+          "xBRQKutTUZpFOaMWiKfdj"
+        ]
+      },
+      "activityCluster": null
+    },
+    {
+      "id": "xBRQKutTUZpFOaMWiKfdj",
+      "stepName": "ap_vendors_upsert",
+      "stepType": "SIMPLE",
+      "icon": "",
+      "indicator": "",
+      "description": "",
+      "deletable": true,
+      "config": {
+        "activityName": "DataTableUpsert",
+        "activityGroup": "DataTables",
+        "activityType": "SIMPLE",
+        "name": "ap_vendors_upsert",
+        "description": "",
+        "dataTable": "dt:{\"id\":\"VFTVUoqPrsJWlSaFKkarf\",\"name\":\"ap_vendors\"}",
+        "ttl": 30,
+        "output": "",
+        "isCustomType": true,
+        "activityStatus": "APPROVED",
+        "config.name": "ap_vendors_upsert",
+        "sourceSchemas": [
+          "yofILGITUPFOeIdXziURJ"
+        ]
+      },
+      "activityCluster": null
+    },
+    {
+      "id": "yofILGITUPFOeIdXziURJ",
+      "stepName": "RESTService",
+      "stepType": "EVENT_SOURCE",
+      "icon": "",
+      "indicator": "",
+      "description": "",
+      "deletable": true,
+      "config": {
+        "activityName": "RESTService",
+        "activityGroup": "HTTP",
+        "activityType": "EVENT_SOURCE",
+        "name": "RESTService",
+        "description": "",
+        "path": "/seed",
+        "method": [
+          "GET"
+        ],
+        "allowedMediaTypes": [
+          "application/json"
+        ],
+        "headers": [],
+        "queryParams": [],
+        "pathParams": [],
+        "output": "tMtVlHKmJkuSNWGMbqNya",
+        "activityStatus": "APPROVED",
+        "showHttpFormSelectionPanel": false,
+        "config.name": "RESTService",
+        "sourceSchemas": []
+      },
+      "activityCluster": null
+    },
+    {
+      "id": "zDexrpeyhZMnqTbRNGsNL",
+      "stepName": "End",
+      "stepType": "END",
+      "icon": "",
+      "indicator": "",
+      "description": "",
+      "deletable": true,
+      "config": {
+        "activityType": "END",
+        "activityName": "End",
+        "activityGroup": "Common",
+        "name": "End",
+        "sourceSchemas": [
+          "GaXRQrWbThEYDdlRbgFGm",
+          "xBRQKutTUZpFOaMWiKfdj",
+          "yofILGITUPFOeIdXziURJ"
+        ],
+        "config.name": "End"
+      }
+    }
+  ],
+  "transitions": [
+    {
+      "id": "AtwIRqKaxtyWmRrnopGjp",
+      "from": "xBRQKutTUZpFOaMWiKfdj",
+      "to": "GaXRQrWbThEYDdlRbgFGm",
+      "handleMap": {
+        "source": "xBRQKutTUZpFOaMWiKfdj_2",
+        "target": "GaXRQrWbThEYDdlRbgFGm_1"
+      },
+      "name": "",
+      "description": "",
+      "type": "DEFAULT",
+      "lineType": "step",
+      "lineColor": "#A7AAB2"
+    },
+    {
+      "id": "oiKVtvPLhLiaPRfncyeCW",
+      "from": "GaXRQrWbThEYDdlRbgFGm",
+      "to": "zDexrpeyhZMnqTbRNGsNL",
+      "handleMap": {
+        "source": "GaXRQrWbThEYDdlRbgFGm_2",
+        "target": "zDexrpeyhZMnqTbRNGsNL_1"
+      },
+      "name": "",
+      "description": "",
+      "type": "DEFAULT",
+      "lineType": "step",
+      "lineColor": "#A7AAB2"
+    },
+    {
+      "id": "rQOubFPNfQQfmAUTNbaRL",
+      "from": "yofILGITUPFOeIdXziURJ",
+      "to": "xBRQKutTUZpFOaMWiKfdj",
+      "handleMap": {
+        "source": "yofILGITUPFOeIdXziURJ_1",
+        "target": "xBRQKutTUZpFOaMWiKfdj_1"
+      },
+      "name": "",
+      "description": "",
+      "type": "DEFAULT",
+      "lineType": "step",
+      "lineColor": "#8c8c8c"
+    }
+  ],
+  "diagram": {
+    "GaXRQrWbThEYDdlRbgFGm": {
+      "x": 388,
+      "y": 48,
+      "handles": [
+        {
+          "type": "target",
+          "position": "left",
+          "id": "GaXRQrWbThEYDdlRbgFGm_1"
+        },
+        {
+          "type": "source",
+          "position": "right",
+          "id": "GaXRQrWbThEYDdlRbgFGm_2"
+        }
+      ],
+      "sourcePosition": "right",
+      "targetPosition": "left"
+    },
+    "xBRQKutTUZpFOaMWiKfdj": {
+      "x": 224,
+      "y": 48,
+      "handles": [
+        {
+          "type": "target",
+          "position": "left",
+          "id": "xBRQKutTUZpFOaMWiKfdj_1"
+        },
+        {
+          "type": "source",
+          "position": "right",
+          "id": "xBRQKutTUZpFOaMWiKfdj_2"
+        }
+      ],
+      "sourcePosition": "right",
+      "targetPosition": "left"
+    },
+    "yofILGITUPFOeIdXziURJ": {
+      "x": 16,
+      "y": 48,
+      "handles": [
+        {
+          "type": "source",
+          "position": "right",
+          "id": "yofILGITUPFOeIdXziURJ_1"
+        }
+      ],
+      "sourcePosition": "right",
+      "targetPosition": null
+    },
+    "zDexrpeyhZMnqTbRNGsNL": {
+      "x": 552,
+      "y": 48,
+      "handles": [
+        {
+          "type": "source",
+          "position": "left",
+          "id": "zDexrpeyhZMnqTbRNGsNL_1"
+        }
+      ],
+      "sourcePosition": null,
+      "targetPosition": "left"
+    }
+  },
+  "mappings": {},
+  "notes": [],
+  "config": {
+    "name": "New Workflow"
+  },
+  "__tableMetadata": [
+    {
+      "id": "rpXGYVAdLSJAEzZOcvoXZ",
+      "name": "ap_purchase_orders",
+      "type": "datatable",
+      "metadata": {
+        "name": "ap_purchase_orders",
+        "id": "rpXGYVAdLSJAEzZOcvoXZ",
+        "revision": 1,
+        "description": "PO to match against",
+        "createdAt": "2026-11-28T09:38:28.126Z",
+        "updatedAt": "2026-11-28T09:38:29.640401521Z",
+        "itemType": "data-table",
+        "ttl": 30,
+        "columns": [
+          {
+            "id": "AiwqhshkKMcdAxMSjWbpJ",
+            "name": "poNumber",
+            "type": "string",
+            "description": "",
+            "primaryKey": true,
+            "mask": false
+          },
+          {
+            "id": "ZncjkvUjWsmijNTxutRsG",
+            "name": "vendorId",
+            "type": "string",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "yGdbGidWdcdMjBYqONuoS",
+            "name": "amount",
+            "type": "number",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "OZkaHKjATbhOeOgOJojoz",
+            "name": "currency",
+            "type": "string",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "CbjOeuziEpjdFOlBtjEOi",
+            "name": "status",
+            "type": "boolean",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          }
+        ],
+        "rows": [],
+        "published": true
+      }
+    },
+    {
+      "id": "VFTVUoqPrsJWlSaFKkarf",
+      "name": "ap_vendors",
+      "type": "datatable",
+      "metadata": {
+        "name": "ap_vendors",
+        "id": "VFTVUoqPrsJWlSaFKkarf",
+        "revision": 1,
+        "description": "Vendor master",
+        "createdAt": "2026-11-28T09:38:02.056Z",
+        "updatedAt": "2026-11-28T09:38:03.919466969Z",
+        "itemType": "data-table",
+        "ttl": 30,
+        "columns": [
+          {
+            "id": "seJhaXLxMVXWkKfQIinJj",
+            "name": "vendorId",
+            "type": "string",
+            "description": "",
+            "primaryKey": true,
+            "mask": false
+          },
+          {
+            "id": "qBFZJXKCARUJuwnyuWjcP",
+            "name": "name",
+            "type": "string",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "XXWqexaBnGKDNNHWyAdIu",
+            "name": "status",
+            "type": "boolean",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "vCRloNOQhopFplpvzRDmx",
+            "name": "riskScore",
+            "type": "number",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "xoeVTxOllsBkpdQpjwZwk",
+            "name": "email",
+            "type": "string",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          }
+        ],
+        "rows": [],
+        "published": true
+      }
+    }
+  ]
+}
