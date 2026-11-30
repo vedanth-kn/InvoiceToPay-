@@ -1,0 +1,151 @@
+{
+  "id": "zkxvGUgucciDwoVSWpRqg",
+  "name": "ApprovalTaskData",
+  "content": {
+    "type": "json-schema",
+    "destination": "source",
+    "content": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "ApprovalTaskData",
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            "object"
+          ]
+        },
+        "properties": {
+          "type": "object",
+          "properties": {
+            "invoiceId": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ]
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "vendorName": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ]
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "amount": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "number"
+                  ]
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "poNumber": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ]
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "matchStatus": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ]
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "route": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ]
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "comment": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ]
+                }
+              },
+              "required": [
+                "type"
+              ]
+            }
+          },
+          "required": [
+            "invoiceId",
+            "vendorName",
+            "amount",
+            "poNumber",
+            "matchStatus",
+            "route",
+            "comment"
+          ]
+        }
+      },
+      "required": [
+        "type",
+        "properties"
+      ]
+    },
+    "name": "ApprovalTaskData",
+    "schemaSource": "file"
+  },
+  "appId": "OWRuzwnpbdpZSGJTxyfyG",
+  "folderId": "zjCOeENMKPJTTHZTvlbeT",
+  "itemType": "appSchemas",
+  "gitEnabled": true
+}

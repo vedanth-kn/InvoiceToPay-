@@ -1,0 +1,87 @@
+{
+  "id": "JwartetSbbZqZkVefgkIR",
+  "name": "ErrorResponse",
+  "content": {
+    "type": "json-schema",
+    "destination": "source",
+    "content": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "ErrorResponse",
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            "object"
+          ]
+        },
+        "properties": {
+          "type": "object",
+          "properties": {
+            "code": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ]
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "message": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ]
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "details": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ]
+                }
+              },
+              "required": [
+                "type"
+              ]
+            }
+          },
+          "required": [
+            "code",
+            "message",
+            "details"
+          ]
+        }
+      },
+      "required": [
+        "type",
+        "properties"
+      ]
+    },
+    "name": "ErrorResponse",
+    "schemaSource": "file"
+  },
+  "appId": "OWRuzwnpbdpZSGJTxyfyG",
+  "folderId": "zjCOeENMKPJTTHZTvlbeT",
+  "itemType": "appSchemas",
+  "gitEnabled": true
+}

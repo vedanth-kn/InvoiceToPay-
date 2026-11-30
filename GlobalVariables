@@ -1,0 +1,57 @@
+{
+  "hKElunqcodmhoGVEoaILk": {
+    "id": "hKElunqcodmhoGVEoaILk",
+    "userId": "e6174915-49e9-4ca7-a8be-1a598eb68904",
+    "name": "InvoiceConfig",
+    "enabled": true,
+    "globalVariableType": null,
+    "description": null,
+    "createdBy": "e6174915-49e9-4ca7-a8be-1a598eb68904",
+    "createdTime": "2026-11-30T15:01:04.440316Z",
+    "lastModifiedBy": "e6174915-49e9-4ca7-a8be-1a598eb68904",
+    "lastModified": "2026-11-30T15:01:04.440321Z",
+    "variables": [
+      {
+        "id": "gmMAtOeRORrShDgSPaBep",
+        "name": "APPROVAL_EXPIRY_HOURS",
+        "type": "number",
+        "defaultValue": null,
+        "enabled": true,
+        "scope": "Application"
+      },
+      {
+        "id": "itPCQITLyOqxCfJRMTsyQ",
+        "name": "AUTO_APPROVE_LIMIT",
+        "type": "number",
+        "defaultValue": 1000,
+        "enabled": true,
+        "scope": "Application"
+      },
+      {
+        "id": "MHtEbyWOsMcTLuzzfvmdp",
+        "name": "ENV_NAME",
+        "type": "string",
+        "defaultValue": "",
+        "enabled": true,
+        "scope": "Application"
+      },
+      {
+        "id": "OubPIYneDPujqwhTTcJtR",
+        "name": "ERP_BASE_URL",
+        "type": "string",
+        "defaultValue": "",
+        "enabled": true,
+        "scope": "Application"
+      },
+      {
+        "id": "DrEYYMjPfZeXBdPjnuOkg",
+        "name": "MATCH_TOLERANCE_PCT",
+        "type": "number",
+        "defaultValue": 2,
+        "enabled": true,
+        "scope": "Application"
+      }
+    ],
+    "version": "0.0.1"
+  }
+}

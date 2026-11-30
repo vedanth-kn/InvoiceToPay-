@@ -1,0 +1,257 @@
+{
+  "id": "kuXxNMdZEsCftBAoLYbMB",
+  "name": "ErpRetry",
+  "description": "",
+  "itemType": "resource",
+  "version": "0.0.1",
+  "appId": "OWRuzwnpbdpZSGJTxyfyG",
+  "folderId": "ZaxchPIdjupGvWzPgnbPt",
+  "activityId": "RetryPolicy",
+  "resourceConfig": {
+    "activityName": "RetryPolicy",
+    "activityGroup": "Common",
+    "activityType": "RESOURCE",
+    "name": "ErpRetry",
+    "description": "",
+    "maxAttempts": 3,
+    "delay": 3000,
+    "maxJitter": 500,
+    "maxDelay": 10000,
+    "config.name": "ErpRetry"
+  },
+  "resourceMeta": {
+    "createdDate": "Mon Nov 30 2026",
+    "createdBy": "admin "
+  },
+  "resourceType": {
+    "id": "RetryPolicy",
+    "version": "0.0.1",
+    "name": "RetryPolicy",
+    "description": "",
+    "itemType": "activity",
+    "stepType": "SIMPLE",
+    "position": null,
+    "handles": [
+      {
+        "position": "left",
+        "type": "source"
+      },
+      {
+        "position": "right",
+        "type": "source"
+      }
+    ],
+    "deletable": true,
+    "form": {
+      "layout": {
+        "type": "tabs",
+        "config": [
+          {
+            "key": "config",
+            "label": "Configuration"
+          }
+        ]
+      },
+      "items": [
+        {
+          "name": "name",
+          "type": "text",
+          "layoutKey": "config",
+          "span": 12,
+          "placeholder": "Enter name of component",
+          "label": "Name",
+          "required": true,
+          "validations": [
+            {
+              "type": "required",
+              "message": "Name is required"
+            },
+            {
+              "type": "required",
+              "message": "Name is required"
+            }
+          ]
+        },
+        {
+          "name": "description",
+          "type": "text",
+          "layoutKey": "config",
+          "span": 12,
+          "placeholder": "Enter description of component",
+          "label": "Description",
+          "required": false,
+          "validations": []
+        },
+        {
+          "defaultValue": "1",
+          "name": "maxAttempts",
+          "type": "number",
+          "layoutKey": "config",
+          "span": 12,
+          "placeholder": "Enter max attempt count here",
+          "infoMsg": "Total number of retry attempts.",
+          "label": "Max Attempts",
+          "required": true,
+          "validations": [
+            {
+              "type": "required",
+              "message": "Max Attempts is required"
+            },
+            {
+              "type": "min",
+              "value": 1,
+              "message": "Please enter a number greater than or equal to 1"
+            },
+            {
+              "type": "min",
+              "value": 1,
+              "message": "Please enter a number greater than or equal to 1"
+            },
+            {
+              "type": "max",
+              "value": 5,
+              "message": "Please enter a number less than or equal to 5"
+            },
+            {
+              "type": "required",
+              "message": "Max Attempts is required"
+            }
+          ]
+        },
+        {
+          "defaultValue": "3000",
+          "name": "delay",
+          "type": "number",
+          "layoutKey": "config",
+          "span": 12,
+          "placeholder": "Enter delay time here (in ms)",
+          "label": "Delay Time",
+          "infoMsg": "Base delay (in milliseconds) before each retry attempt.",
+          "required": true,
+          "validations": [
+            {
+              "type": "required",
+              "message": "Delay Time is required"
+            },
+            {
+              "type": "min",
+              "value": 1000,
+              "message": "Please enter a number greater than or equal to 1000"
+            },
+            {
+              "type": "max",
+              "value": 10000,
+              "message": "Please enter a number less than or equal to 10000"
+            },
+            {
+              "type": "min",
+              "value": 1000,
+              "message": "Please enter a number greater than or equal to 1000"
+            },
+            {
+              "type": "max",
+              "value": 10000,
+              "message": "Please enter a number less than or equal to 10000"
+            },
+            {
+              "type": "required",
+              "message": "Delay Time is required"
+            }
+          ]
+        },
+        {
+          "defaultValue": "500",
+          "name": "maxJitter",
+          "type": "number",
+          "layoutKey": "config",
+          "span": 12,
+          "placeholder": "Enter number here",
+          "label": "Max Jitter",
+          "infoMsg": "Maximum random delay (in milliseconds) added on top of the base delay to avoid retry spikes.",
+          "required": false,
+          "validations": [
+            {
+              "type": "min",
+              "value": 500,
+              "message": "Please enter a number greater than or equal to 500"
+            },
+            {
+              "type": "max",
+              "value": 2000,
+              "message": "Please enter a number less than or equal to 2000"
+            }
+          ]
+        },
+        {
+          "defaultValue": "10000",
+          "name": "maxDelay",
+          "type": "number",
+          "layoutKey": "config",
+          "span": 12,
+          "placeholder": "Enter number here",
+          "label": "Max Delay Time",
+          "infoMsg": "Maximum allowed delay (in milliseconds) after applying delay and jitter. Acts as a hard cap.",
+          "required": false,
+          "validations": [
+            {
+              "type": "min",
+              "value": 1000,
+              "message": "Please enter a number greater than or equal to 1000"
+            },
+            {
+              "type": "max",
+              "value": 20000,
+              "message": "Please enter a number less than or equal to 20000"
+            },
+            {
+              "type": "min",
+              "value": 1000,
+              "message": "Please enter a number greater than or equal to 1000"
+            },
+            {
+              "type": "max",
+              "value": 20000,
+              "message": "Please enter a number less than or equal to 20000"
+            }
+          ]
+        }
+      ]
+    },
+    "config": {
+      "activityGroup": "Common",
+      "activityName": "RetryPolicy",
+      "activityType": "RESOURCE"
+    },
+    "validationSchema": null,
+    "defaultConfig": {
+      "activityGroup": "Common",
+      "activityName": "RetryPolicy",
+      "activityType": "RESOURCE"
+    },
+    "visible": true,
+    "sourcePosition": "right",
+    "targetPosition": "left",
+    "indicator": null,
+    "activityGroupId": "Common",
+    "icon": "<svg width=\"36\" height=\"36\" viewBox=\"0 0 36 36\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><g clip-path=\"url(#a)\" stroke=\"#347aec\"><circle cx=\"18\" cy=\"18\" r=\"14.5\" fill=\"#edf4ff\"/><path d=\"M14.234 15.79h-3.75m0 0v-3.75m0 3.75 2.657-2.65a6.875 6.875 0 1 1 0 9.72\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><defs><clipPath id=\"a\"><path fill=\"#fff\" d=\"M3 3h30v30H3z\"/></clipPath></defs></svg>",
+    "icon_id": null,
+    "publisher": null,
+    "createdOn": "2026-02-09T09:38:17.548",
+    "createdBy": "abhishekr@ivoyant.com",
+    "updatedOn": "2026-02-09T09:38:17.548",
+    "publishedOn": "2026-02-09T09:38:17.548",
+    "updatedBy": null,
+    "customActivity": true,
+    "status": "APPROVED",
+    "activityCluster": null,
+    "tags": [
+      "RetryPolicy",
+      "Retry"
+    ],
+    "meta": null,
+    "comments": null,
+    "activityTestEnabled": false,
+    "defaultActivitySchema": null,
+    "activityTest": null
+  }
+}

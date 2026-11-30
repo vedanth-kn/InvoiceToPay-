@@ -1,0 +1,254 @@
+{
+  "id": "zrxlJUYmyboZLvLmzeyGj",
+  "name": "InvoiceRequest",
+  "content": {
+    "type": "json-schema",
+    "destination": "source",
+    "name": "InvoiceRequest",
+    "schemaSource": "file",
+    "content": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "InvoiceRequest",
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            "object"
+          ]
+        },
+        "required": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "properties": {
+          "type": "object",
+          "properties": {
+            "vendorId": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ]
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "invoiceNumber": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ]
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "poNumber": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ]
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "amount": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "number"
+                  ]
+                },
+                "exclusiveMinimum": {
+                  "type": "number",
+                  "default": 0,
+                  "examples": [
+                    0
+                  ]
+                }
+              },
+              "required": [
+                "type",
+                "exclusiveMinimum"
+              ]
+            },
+            "currency": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ]
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "invoiceDate": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ]
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "description": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ]
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "lines": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "array"
+                  ]
+                },
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "type": {
+                      "type": "string",
+                      "default": "",
+                      "examples": [
+                        "object"
+                      ]
+                    },
+                    "properties": {
+                      "type": "object",
+                      "properties": {
+                        "item": {
+                          "type": "object",
+                          "properties": {
+                            "type": {
+                              "type": "string",
+                              "default": "",
+                              "examples": [
+                                "string"
+                              ]
+                            }
+                          },
+                          "required": [
+                            "type"
+                          ]
+                        },
+                        "qty": {
+                          "type": "object",
+                          "properties": {
+                            "type": {
+                              "type": "string",
+                              "default": "",
+                              "examples": [
+                                "number"
+                              ]
+                            }
+                          },
+                          "required": [
+                            "type"
+                          ]
+                        },
+                        "unitPrice": {
+                          "type": "object",
+                          "properties": {
+                            "type": {
+                              "type": "string",
+                              "default": "",
+                              "examples": [
+                                "number"
+                              ]
+                            }
+                          },
+                          "required": [
+                            "type"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "item",
+                        "qty",
+                        "unitPrice"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "type",
+                    "properties"
+                  ]
+                }
+              },
+              "required": [
+                "type",
+                "items"
+              ]
+            }
+          },
+          "required": [
+            "vendorId",
+            "invoiceNumber",
+            "poNumber",
+            "amount",
+            "currency",
+            "invoiceDate",
+            "description",
+            "lines"
+          ]
+        }
+      },
+      "required": [
+        "type",
+        "required",
+        "properties"
+      ]
+    }
+  },
+  "appId": "OWRuzwnpbdpZSGJTxyfyG",
+  "folderId": "zjCOeENMKPJTTHZTvlbeT",
+  "itemType": "appSchemas",
+  "gitEnabled": true
+}
