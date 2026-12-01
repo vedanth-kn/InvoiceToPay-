@@ -1,0 +1,35 @@
+{
+  "id": "CQDDYydEqLkZIqwFibyFa",
+  "name": "ErpPayableResponse",
+  "content": {
+    "type": "json-schema",
+    "destination": "source",
+    "schemaSource": "file",
+    "name": "ErpPayableResponse",
+    "content": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "ErpPayableResponse",
+      "type": "object",
+      "properties": {
+        "ledgerId": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "postedAt": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "ledgerId",
+        "status",
+        "postedAt"
+      ]
+    }
+  },
+  "appId": "OWRuzwnpbdpZSGJTxyfyG",
+  "folderId": "zjCOeENMKPJTTHZTvlbeT",
+  "itemType": "appSchemas",
+  "gitEnabled": true
+}

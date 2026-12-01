@@ -1,87 +1,43 @@
 {
-  "id": "CQDDYydEqLkZIqwFibyFa",
+  "id": "awLSkXiZzhfWeqawugCCo",
   "name": "ErpPayableRequest",
+  "appId": "OWRuzwnpbdpZSGJTxyfyG",
+  "folderId": "jJznXKGmyiWLRVKxbwoAe",
   "content": {
     "type": "json-schema",
     "destination": "source",
+    "schemaSource": "file",
+    "name": "ErpPayableRequest",
     "content": {
       "$schema": "https://json-schema.org/draft/2020-12/schema",
       "title": "ErpPayableRequest",
       "type": "object",
       "properties": {
-        "type": {
+        "invoiceId": {
           "type": "string",
-          "default": "",
-          "examples": [
-            "object"
-          ]
+          "default": ""
         },
-        "properties": {
-          "type": "object",
-          "properties": {
-            "ledgerId": {
-              "type": "object",
-              "properties": {
-                "type": {
-                  "type": "string",
-                  "default": "",
-                  "examples": [
-                    "string"
-                  ]
-                }
-              },
-              "required": [
-                "type"
-              ]
-            },
-            "status": {
-              "type": "object",
-              "properties": {
-                "type": {
-                  "type": "string",
-                  "default": "",
-                  "examples": [
-                    "string"
-                  ]
-                }
-              },
-              "required": [
-                "type"
-              ]
-            },
-            "postedAt": {
-              "type": "object",
-              "properties": {
-                "type": {
-                  "type": "string",
-                  "default": "",
-                  "examples": [
-                    "string"
-                  ]
-                }
-              },
-              "required": [
-                "type"
-              ]
-            }
-          },
-          "required": [
-            "ledgerId",
-            "status",
-            "postedAt"
-          ]
+        "vendorId": {
+          "type": "string",
+          "default": ""
+        },
+        "amount": {
+          "type": "number",
+          "default": 0
+        },
+        "currency": {
+          "type": "string",
+          "default": ""
         }
       },
       "required": [
-        "type",
-        "properties"
+        "invoiceId",
+        "vendorId",
+        "amount",
+        "currency"
       ]
-    },
-    "name": "ErpPayableRequest",
-    "schemaSource": "file"
+    }
   },
-  "appId": "OWRuzwnpbdpZSGJTxyfyG",
-  "folderId": "zjCOeENMKPJTTHZTvlbeT",
   "itemType": "appSchemas",
   "gitEnabled": true
 }

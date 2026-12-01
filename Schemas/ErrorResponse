@@ -4,81 +4,29 @@
   "content": {
     "type": "json-schema",
     "destination": "source",
+    "schemaSource": "file",
+    "name": "ErrorResponse",
     "content": {
-      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "$schema": "http://json-schema.org/draft-07/schema#",
       "title": "ErrorResponse",
       "type": "object",
       "properties": {
-        "type": {
-          "type": "string",
-          "default": "",
-          "examples": [
-            "object"
-          ]
+        "code": {
+          "type": "string"
         },
-        "properties": {
-          "type": "object",
-          "properties": {
-            "code": {
-              "type": "object",
-              "properties": {
-                "type": {
-                  "type": "string",
-                  "default": "",
-                  "examples": [
-                    "string"
-                  ]
-                }
-              },
-              "required": [
-                "type"
-              ]
-            },
-            "message": {
-              "type": "object",
-              "properties": {
-                "type": {
-                  "type": "string",
-                  "default": "",
-                  "examples": [
-                    "string"
-                  ]
-                }
-              },
-              "required": [
-                "type"
-              ]
-            },
-            "details": {
-              "type": "object",
-              "properties": {
-                "type": {
-                  "type": "string",
-                  "default": "",
-                  "examples": [
-                    "string"
-                  ]
-                }
-              },
-              "required": [
-                "type"
-              ]
-            }
-          },
-          "required": [
-            "code",
-            "message",
-            "details"
-          ]
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "string"
         }
       },
       "required": [
-        "type",
-        "properties"
+        "code",
+        "message",
+        "details"
       ]
-    },
-    "name": "ErrorResponse",
-    "schemaSource": "file"
+    }
   },
   "appId": "OWRuzwnpbdpZSGJTxyfyG",
   "folderId": "zjCOeENMKPJTTHZTvlbeT",
