@@ -1,0 +1,24 @@
+{
+  "id": "kSkrwXfYWYoXeSPYiECoD",
+  "name": "ProcessRequest",
+  "appId": "OWRuzwnpbdpZSGJTxyfyG",
+  "folderId": "PzdODxTQFCdUoECpIfkJH",
+  "content": {
+    "type": "json-schema",
+    "destination": "source",
+    "content": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "object",
+      "properties": {
+        "invoiceId": {
+          "type": "string"
+        }
+      },
+      "title": "ProcessRequest"
+    },
+    "name": "ProcessRequest",
+    "schemaSource": "file"
+  },
+  "itemType": "appSchemas",
+  "gitEnabled": true
+}

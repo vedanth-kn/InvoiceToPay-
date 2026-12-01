@@ -4,7 +4,7 @@
   "workflowName": "IngestInvoice",
   "itemType": "workflow",
   "appId": "OWRuzwnpbdpZSGJTxyfyG",
-  "folderId": "KvRbCJlWtHefxLhlEYOxb",
+  "folderId": "jsYWYQDqmScLIcKHujMpT",
   "type": "ORCHESTRATION",
   "version": "0.0.1",
   "steps": [
@@ -138,7 +138,7 @@
             "name": "group_1",
             "filters": [
               {
-                "field": "invoiceId",
+                "field": "vendorId",
                 "operator": "=",
                 "condition": "AND"
               },
@@ -149,7 +149,9 @@
             ]
           }
         ],
+        "orderBy": [],
         "isSummarize": false,
+        "aggregates": [],
         "output": "",
         "isCustomType": true,
         "activityStatus": "APPROVED",
@@ -913,6 +915,27 @@
           "statusCode": "202",
           "body": {
             "__expr__": "parseJson(concat('{\"invoiceId\":\"', $.Mapper.invoiceId, '\",\"status\":\"RECEIVED\",\"message\":\"Invoice accepted for processing.\"}'))"
+          }
+        }
+      },
+      "attributes": {}
+    },
+    "BNGmCQeimiFFnGFNIYOeX": {
+      "metaInfo": {
+        "id": "BNGmCQeimiFFnGFNIYOeX",
+        "versionInfo": {
+          "version": "1.0.0"
+        },
+        "name": "DataTableQuery",
+        "description": ""
+      },
+      "mappings": {
+        "DataTableQuery": {
+          "conditions": {
+            "group_1": {
+              "vendorId": "$.RESTService.body.vendorId",
+              "invoiceNumber": "$.RESTService.body.invoiceNumber"
+            }
           }
         }
       },
