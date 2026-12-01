@@ -1,5 +1,5 @@
 {
-  "folderId": "IWqMOKlTdKLuVwZOWWJse",
+  "folderId": "jCsSmDziAfHsdPndFEDJR",
   "appId": "OWRuzwnpbdpZSGJTxyfyG",
   "id": "dFnISsmwACNYAcViAqdgb",
   "name": "SeedData",
@@ -179,8 +179,8 @@
         "isCustomType": true,
         "activityStatus": "APPROVED",
         "sourceSchemas": [
-          "KsCupUpRxKnSBkEmHEroe",
-          "cqlbEyzsINvoSTCoINNke"
+          "cqlbEyzsINvoSTCoINNke",
+          "KsCupUpRxKnSBkEmHEroe"
         ],
         "config.name": "ap_purchase_orders_upsert"
       },
@@ -246,42 +246,6 @@
     }
   ],
   "diagram": {
-    "KsCupUpRxKnSBkEmHEroe": {
-      "x": 160,
-      "y": 0,
-      "handles": [
-        {
-          "type": "target",
-          "position": "left",
-          "id": "KsCupUpRxKnSBkEmHEroe_1"
-        },
-        {
-          "type": "source",
-          "position": "right",
-          "id": "KsCupUpRxKnSBkEmHEroe_2"
-        }
-      ],
-      "sourcePosition": "right",
-      "targetPosition": "left"
-    },
-    "pFuhUzxbtnRgrnFUZUjgb": {
-      "x": 320,
-      "y": 0,
-      "handles": [
-        {
-          "type": "target",
-          "position": "left",
-          "id": "pFuhUzxbtnRgrnFUZUjgb_1"
-        },
-        {
-          "type": "source",
-          "position": "right",
-          "id": "pFuhUzxbtnRgrnFUZUjgb_2"
-        }
-      ],
-      "sourcePosition": "right",
-      "targetPosition": "left"
-    },
     "cqlbEyzsINvoSTCoINNke": {
       "x": 0,
       "y": 0,
@@ -313,6 +277,24 @@
       "sourcePosition": "right",
       "targetPosition": "left"
     },
+    "KsCupUpRxKnSBkEmHEroe": {
+      "x": 160,
+      "y": 0,
+      "handles": [
+        {
+          "type": "target",
+          "position": "left",
+          "id": "KsCupUpRxKnSBkEmHEroe_1"
+        },
+        {
+          "type": "source",
+          "position": "right",
+          "id": "KsCupUpRxKnSBkEmHEroe_2"
+        }
+      ],
+      "sourcePosition": "right",
+      "targetPosition": "left"
+    },
     "lpMBELTGHeWdlnTJvJBUv": {
       "x": 640,
       "y": 0,
@@ -324,6 +306,24 @@
         }
       ],
       "sourcePosition": null,
+      "targetPosition": "left"
+    },
+    "pFuhUzxbtnRgrnFUZUjgb": {
+      "x": 320,
+      "y": 0,
+      "handles": [
+        {
+          "type": "target",
+          "position": "left",
+          "id": "pFuhUzxbtnRgrnFUZUjgb_1"
+        },
+        {
+          "type": "source",
+          "position": "right",
+          "id": "pFuhUzxbtnRgrnFUZUjgb_2"
+        }
+      ],
+      "sourcePosition": "right",
       "targetPosition": "left"
     }
   },
@@ -342,11 +342,11 @@
         "ap_vendors_upsert": {
           "records": [
             {
-              "#forEach ($.RESTService.body.vendors) as record": [
+              "#forEach ($.RESTService.body.vendors) as record, true": [
                 {
                   "vendorId": ".vendorId",
                   "name": ".name",
-                  "status": "equalsIgnoreCase(.status, 'true')",
+                  "status": ".status",
                   "riskScore": ".riskScore",
                   "email": ".email",
                   "__arrayItemName__": "record"
@@ -371,13 +371,13 @@
         "ap_purchase_orders_upsert": {
           "records": [
             {
-              "#forEach ($.RESTService.body.purchaseOrders) as record": [
+              "#forEach ($.RESTService.body.purchaseOrders) as record, true": [
                 {
                   "poNumber": ".poNumber",
                   "vendorId": ".vendorId",
                   "amount": ".amount",
                   "currency": ".currency",
-                  "status": "equalsIgnoreCase(.status, 'true')",
+                  "status": ".status",
                   "__arrayItemName__": "record"
                 }
               ]
@@ -418,10 +418,10 @@
       "metadata": {
         "name": "ap_vendors",
         "id": "vcWCxgzzEuzIpChuxCsNm",
-        "revision": 2,
+        "revision": 3,
         "description": "Vendor master",
         "createdAt": "2026-11-30T06:12:56.776Z",
-        "updatedAt": "2026-11-30T14:04:50.425021231Z",
+        "updatedAt": "2026-12-01T15:13:34.032485770Z",
         "itemType": "data-table",
         "ttl": 2160,
         "columns": [
@@ -444,7 +444,7 @@
           {
             "id": "aAfTXctfhEFhnHaJSKLsm",
             "name": "status",
-            "type": "boolean",
+            "type": "string",
             "description": "",
             "primaryKey": false,
             "mask": false
@@ -477,10 +477,10 @@
       "metadata": {
         "name": "ap_purchase_orders",
         "id": "uZRIGcbsJQtWqXotzHGzz",
-        "revision": 2,
+        "revision": 3,
         "description": "PO to match against",
         "createdAt": "2026-11-30T06:07:24.681Z",
-        "updatedAt": "2026-11-30T14:04:43.767517479Z",
+        "updatedAt": "2026-12-01T15:14:04.854184620Z",
         "itemType": "data-table",
         "ttl": 2160,
         "columns": [
@@ -519,7 +519,7 @@
           {
             "id": "dVJAVHjcJVUilOLdNidFQ",
             "name": "status",
-            "type": "boolean",
+            "type": "string",
             "description": "",
             "primaryKey": false,
             "mask": false
