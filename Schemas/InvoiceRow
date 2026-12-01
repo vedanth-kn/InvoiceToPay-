@@ -1,0 +1,48 @@
+{
+  "id": "uqbquCMGHxVzcXnsvCzjR",
+  "name": "InvoiceRow",
+  "appId": "OWRuzwnpbdpZSGJTxyfyG",
+  "folderId": "GqXozSNxzGbRSbsrdwUkz",
+  "content": {
+    "type": "json-schema",
+    "destination": "source",
+    "content": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "InvoiceRow",
+      "type": "object",
+      "properties": {
+        "invoiceId": {
+          "type": "string"
+        },
+        "vendorId": {
+          "type": "string"
+        },
+        "invoiceNumber": {
+          "type": "string"
+        },
+        "poNumber": {
+          "type": "string"
+        },
+        "amount": {
+          "type": "number"
+        },
+        "currency": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "createdAt": {
+          "type": "string"
+        },
+        "updatedAt": {
+          "type": "string"
+        }
+      }
+    },
+    "name": "InvoiceRow",
+    "schemaSource": "file"
+  },
+  "itemType": "appSchemas",
+  "gitEnabled": true
+}

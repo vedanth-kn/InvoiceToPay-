@@ -4,34 +4,296 @@
   "workflowName": "IngestInvoice",
   "itemType": "workflow",
   "appId": "OWRuzwnpbdpZSGJTxyfyG",
-  "folderId": "cxnJYuCNwuGPApzssOLAH",
+  "folderId": "EUZDWpdfKqIeEQTXjTCPe",
   "type": "ORCHESTRATION",
   "version": "0.0.1",
   "steps": [
     {
-      "id": "LwLNjFFtItnIKaCjUItcv",
-      "stepName": "End",
-      "stepType": "END",
-      "icon": "",
+      "id": "aVwHgXuIkhaVFLMnmqvxr",
+      "stepName": "Response409",
+      "stepType": "SIMPLE",
+      "icon": "<svg width=\"37\" height=\"36\" viewBox=\"0 0 37 36\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M21.9378 19.9571V15.5781L14.0781 23.2413L21.9378 30.9044V26.416C27.5518 26.416 31.4816 28.1676 34.2887 31.9992C33.1658 26.5255 29.7974 21.0518 21.9378 19.9571Z\" fill=\"#415FFF\"/>\n<path d=\"M8 13L16 13\" stroke=\"#415FFF\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n <path d=\"M8 17H13\" stroke=\"#415FFF\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M14.1185 26.4181L9.02673 29.4737V25.6842H6.50041C5.49538 25.6842 4.53151 25.285 3.82085 24.5743C3.11018 23.8636 2.71094 22.8998 2.71094 21.8947V11.7895C2.71094 10.7844 3.11018 9.82058 3.82085 9.10991C4.53151 8.39925 5.49538 8 6.50041 8H21.6583C22.6633 8 23.6272 8.39925 24.3379 9.10991C25.0485 9.82058 25.4478 10.7844 25.4478 11.7895V18.1053\" fill=\"#415FFF\" fill-opacity=\"0.12\"/>\n <path d=\"M14.1185 26.4181L9.02673 29.4737V25.6842H6.50041C5.49538 25.6842 4.53151 25.285 3.82085 24.5743C3.11018 23.8636 2.71094 22.8998 2.71094 21.8947V11.7895C2.71094 10.7844 3.11018 9.82058 3.82085 9.10991C4.53151 8.39925 5.49538 8 6.50041 8H21.6583C22.6633 8 23.6272 8.39925 24.3379 9.10991C25.0485 9.82058 25.4478 10.7844 25.4478 11.7895V18.1053\" stroke=\"#415FFF\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
       "indicator": "",
       "description": "",
       "deletable": true,
       "config": {
-        "activityType": "END",
-        "activityName": "End",
+        "activityName": "Response",
         "activityGroup": "Common",
-        "name": "End",
+        "activityType": "SIMPLE",
+        "name": "Response409",
+        "description": "",
+        "stream": false,
+        "streamResource": "ref:{\"id\":\"\",\"name\":\"\"}",
+        "output": "",
+        "activityStatus": "APPROVED",
+        "showHttpFormSelectionPanel": false,
+        "config.name": "Response409",
+        "sourceSchemas": [
+          "BNGmCQeimiFFnGFNIYOeX",
+          "VoepPdHausKXOjmewwxKw"
+        ]
+      }
+    },
+    {
+      "id": "aYMhodMVCWfUhNgkulOMQ",
+      "stepName": "End_1",
+      "stepType": "END",
+      "icon": "<svg width=\"36\" height=\"36\" viewBox=\"0 0 36 36\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path opacity=\"0.2\" d=\"M18.002 4.5C15.3319 4.5 12.7218 5.29176 10.5018 6.77516C8.2817 8.25856 6.55137 10.367 5.52959 12.8338C4.5078 15.3006 4.24046 18.015 4.76136 20.6337C5.28226 23.2525 6.56801 25.6579 8.45602 27.5459C10.344 29.434 12.7495 30.7197 15.3682 31.2406C17.987 31.7615 20.7014 31.4942 23.1682 30.4724C25.635 29.4506 27.7434 27.7203 29.2268 25.5002C30.7102 23.2801 31.502 20.67 31.502 18C31.502 16.2272 31.1528 14.4717 30.4743 12.8338C29.7959 11.1959 28.8015 9.70765 27.5479 8.45405C26.2943 7.20046 24.8061 6.20606 23.1682 5.52762C21.5303 4.84918 19.7748 4.5 18.002 4.5V4.5ZM21.377 21.375H14.627V14.625H21.377V21.375Z\" fill=\"#F25757\"/>\n <path d=\"M18.002 31.5C25.4578 31.5 31.502 25.4558 31.502 18C31.502 10.5442 25.4578 4.5 18.002 4.5C10.5461 4.5 4.50195 10.5442 4.50195 18C4.50195 25.4558 10.5461 31.5 18.002 31.5Z\" stroke=\"#F25757\" stroke-miterlimit=\"10\"/>\n<path d=\"M21.373 14.625H14.623V21.375H21.373V14.625Z\" stroke=\"#F25757\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>",
+      "indicator": "",
+      "description": "This activity is for scheduling.",
+      "deletable": true,
+      "config": {
+        "name": "End_1",
+        "description": "",
+        "activityType": "END",
+        "activityGroup": "Common",
+        "activityName": "End",
+        "activityStatus": "APPROVED",
+        "showHttpFormSelectionPanel": false,
+        "config.name": "End_1",
+        "sourceSchemas": [
+          "vsGyenENHHZfuafjGZSGB",
+          "MGELtczblfXprwvtthFaw",
+          "wZuUzqmFmzCxZancQcVoa",
+          "iGShISdvsJNZdbgNHqXbd",
+          "BNGmCQeimiFFnGFNIYOeX",
+          "VoepPdHausKXOjmewwxKw"
+        ]
+      }
+    },
+    {
+      "id": "BNGmCQeimiFFnGFNIYOeX",
+      "stepName": "DataTableQuery",
+      "stepType": "SIMPLE",
+      "icon": "<svg width=\"34\" height=\"34\" viewBox=\"0 0 34 34\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M4 7.13725C4 5.4046 5.44473 4 7.22689 4H11.9664H20.0336H24.7731C26.5553 4 28 5.4046 28 7.13725V10.0784V20.8627C28 22.5954 26.5553 24 24.7731 24H20.0336H11.9664H7.22689C5.44473 24 4 22.5954 4 20.8627V10.0784V7.13725Z\" fill=\"#E8ECFF\"/>\n<path d=\"M4 10.0784V20.8627C4 22.5954 5.44473 24 7.22689 24H11.9664M4 10.0784V7.13725C4 5.4046 5.44473 4 7.22689 4H11.9664M4 10.0784H28M11.9664 4H20.0336M11.9664 4L11.9664 24M20.0336 4H24.7731C26.5553 4 28 5.4046 28 7.13725V10.0784M20.0336 4L20.0336 24M28 10.0784V20.8627C28 22.5954 26.5553 24 24.7731 24H20.0336M20.0336 24H11.9664\" stroke=\"#5C41FF\"/>\n<path d=\"M32.4524 23.98C32.4524 24.9649 32.2584 25.9402 31.8815 26.8501C31.5046 27.7601 30.9521 28.5869 30.2557 29.2833C29.5593 29.9797 28.7325 30.5322 27.8225 30.9091C26.9126 31.286 25.9373 31.48 24.9524 31.48C23.9675 31.48 22.9922 31.286 22.0823 30.9091C21.1723 30.5322 20.3455 29.9797 19.6491 29.2833C19.2538 28.888 18.9049 28.4507 18.6081 27.98C18.3821 27.6215 18.1863 27.2436 18.0233 26.8501C17.8044 26.3217 17.6472 25.7712 17.5539 25.2097C17.4865 24.8042 17.4524 24.3929 17.4524 23.98C17.4524 22.7124 17.7733 21.478 18.37 20.3852C18.7097 19.7631 19.1389 19.1869 19.6491 18.6767C20.4181 17.9077 21.337 17.3229 22.337 16.9508C22.8877 16.7459 23.4629 16.6055 24.0513 16.5343C24.3488 16.4983 24.6497 16.48 24.9524 16.48C25.2254 16.48 25.4968 16.4949 25.7656 16.5242C27.4557 16.7085 29.0422 17.4632 30.2557 18.6767C31.6622 20.0832 32.4524 21.9909 32.4524 23.98Z\" fill=\"#5C41FF\" stroke=\"white\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M26.9948 25.995L28.2538 27.254M27.3598 23.83C27.3598 24.501 27.0933 25.1445 26.6188 25.619C26.1443 26.0935 25.5008 26.36 24.8298 26.36C24.1588 26.36 23.5153 26.0935 23.0408 25.619C22.5664 25.1445 22.2998 24.501 22.2998 23.83C22.2998 23.159 22.5664 22.5155 23.0408 22.041C23.5153 21.5666 24.1588 21.3 24.8298 21.3C25.5008 21.3 26.1443 21.5666 26.6188 22.041C27.0933 22.5155 27.3598 23.159 27.3598 23.83Z\" stroke=\"white\" stroke-linecap=\"round\"/>\n</svg>\n",
+      "indicator": "",
+      "description": "",
+      "deletable": true,
+      "config": {
+        "activityName": "DataTableQuery",
+        "activityGroup": "DataTables",
+        "activityType": "SIMPLE",
+        "name": "DataTableQuery",
+        "description": "",
+        "dataTable": "dt:{\"id\":\"iZLDueduscbKzDLoIQJTO\",\"name\":\"ap_invoices\"}",
+        "pageSize": 100,
+        "batchSize": 0,
+        "rowNum": false,
+        "columns": [
+          {
+            "name": "invoiceId",
+            "isKey": true
+          },
+          {
+            "name": "vendorId",
+            "isKey": false
+          },
+          {
+            "name": "invoiceNumber",
+            "isKey": false
+          },
+          {
+            "name": "poNumber",
+            "isKey": false
+          },
+          {
+            "name": "amount",
+            "isKey": false
+          },
+          {
+            "name": "currency",
+            "isKey": false
+          },
+          {
+            "name": "status",
+            "isKey": false
+          },
+          {
+            "name": "route",
+            "isKey": false
+          },
+          {
+            "name": "matchStatus",
+            "isKey": false
+          },
+          {
+            "name": "approver",
+            "isKey": false
+          },
+          {
+            "name": "reason",
+            "isKey": false
+          },
+          {
+            "name": "createdAt",
+            "isKey": false
+          },
+          {
+            "name": "updatedAt",
+            "isKey": false
+          }
+        ],
+        "conditions": [
+          {
+            "name": "group_1",
+            "filters": [
+              {
+                "field": "invoiceId",
+                "operator": "=",
+                "condition": "AND"
+              },
+              {
+                "field": "invoiceNumber",
+                "operator": "="
+              }
+            ]
+          }
+        ],
+        "isSummarize": false,
+        "output": "",
+        "isCustomType": true,
+        "activityStatus": "APPROVED",
+        "config.name": "DataTableQuery",
         "sourceSchemas": [
           "VoepPdHausKXOjmewwxKw"
+        ]
+      }
+    },
+    {
+      "id": "iGShISdvsJNZdbgNHqXbd",
+      "stepName": "Mapper",
+      "stepType": "SIMPLE",
+      "icon": "<svg width=\"37\" height=\"37\" viewBox=\"0 0 37 37\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M6.5 30C11.1787 30 16.7194 28.1041 19.6097 24.002C21.9529 20.6794 24.7865 19.2581 30.5 19.2581V16.8717C26.131 16.8717 21.091 17.3728 17.7774 22.0742C15.1632 25.7839 10.709 27.6135 6.5 27.6135V30Z\" fill=\"#415FFF\"/>\n<path d=\"M6.5 19.1283C11.1787 19.1283 16.7194 17.2324 19.6097 13.1303C21.9529 9.80778 24.7865 8.38649 30.5 8.38649V6C26.131 6 21.091 6.50116 17.7774 11.2025C15.1632 14.9122 10.709 16.7419 6.5 16.7419V19.1283Z\" fill=\"#415FFF\"/>\n<path d=\"M30.5 30C25.8213 30 20.2806 28.1041 17.3903 24.002C15.0471 20.6794 12.2135 19.2581 6.5 19.2581V16.8717C10.869 16.8717 15.909 17.3728 19.2226 22.0742C21.8368 25.7839 26.291 27.6135 30.5 27.6135V30Z\" fill=\"#415FFF\"/>\n<path d=\"M30.5 19.1283C25.8213 19.1283 20.2806 17.2324 17.3903 13.1303C15.0471 9.80778 12.2135 8.38649 6.5 8.38649V6C10.869 6 15.909 6.50116 19.2226 11.2025C21.8368 14.9122 26.291 16.7419 30.5 16.7419V19.1283Z\" fill=\"#415FFF\"/>\n</svg>\n",
+      "indicator": "",
+      "description": "",
+      "deletable": true,
+      "config": {
+        "activityName": "Mapper",
+        "activityGroup": "Common",
+        "activityType": "SIMPLE",
+        "name": "Mapper",
+        "description": "",
+        "includeNullValues": false,
+        "includeEmptyValues": false,
+        "output": "",
+        "activityStatus": "APPROVED",
+        "config.name": "Mapper",
+        "sourceSchemas": [
+          "VoepPdHausKXOjmewwxKw",
+          "BNGmCQeimiFFnGFNIYOeX"
         ],
-        "config.name": "End"
+        "targetSchema": "uqbquCMGHxVzcXnsvCzjR"
+      },
+      "activityCluster": null
+    },
+    {
+      "id": "lXzMRmtkvrEydqmjOThqZ",
+      "stepName": "End",
+      "stepType": "END",
+      "icon": "<svg width=\"36\" height=\"36\" viewBox=\"0 0 36 36\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path opacity=\"0.2\" d=\"M18.002 4.5C15.3319 4.5 12.7218 5.29176 10.5018 6.77516C8.2817 8.25856 6.55137 10.367 5.52959 12.8338C4.5078 15.3006 4.24046 18.015 4.76136 20.6337C5.28226 23.2525 6.56801 25.6579 8.45602 27.5459C10.344 29.434 12.7495 30.7197 15.3682 31.2406C17.987 31.7615 20.7014 31.4942 23.1682 30.4724C25.635 29.4506 27.7434 27.7203 29.2268 25.5002C30.7102 23.2801 31.502 20.67 31.502 18C31.502 16.2272 31.1528 14.4717 30.4743 12.8338C29.7959 11.1959 28.8015 9.70765 27.5479 8.45405C26.2943 7.20046 24.8061 6.20606 23.1682 5.52762C21.5303 4.84918 19.7748 4.5 18.002 4.5V4.5ZM21.377 21.375H14.627V14.625H21.377V21.375Z\" fill=\"#F25757\"/>\n <path d=\"M18.002 31.5C25.4578 31.5 31.502 25.4558 31.502 18C31.502 10.5442 25.4578 4.5 18.002 4.5C10.5461 4.5 4.50195 10.5442 4.50195 18C4.50195 25.4558 10.5461 31.5 18.002 31.5Z\" stroke=\"#F25757\" stroke-miterlimit=\"10\"/>\n<path d=\"M21.373 14.625H14.623V21.375H21.373V14.625Z\" stroke=\"#F25757\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>",
+      "indicator": "",
+      "description": "This activity is for scheduling.",
+      "deletable": true,
+      "config": {
+        "name": "End",
+        "description": "",
+        "activityType": "END",
+        "activityGroup": "Common",
+        "activityName": "End",
+        "activityStatus": "APPROVED",
+        "showHttpFormSelectionPanel": false,
+        "config.name": "End",
+        "sourceSchemas": [
+          "NTfedOUXnkRXPVencEfpT",
+          "VoepPdHausKXOjmewwxKw"
+        ]
+      }
+    },
+    {
+      "id": "MGELtczblfXprwvtthFaw",
+      "stepName": "InsertAudit",
+      "stepType": "SIMPLE",
+      "icon": "<svg width=\"34\" height=\"34\" viewBox=\"0 0 34 34\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M4 7.13725C4 5.4046 5.44473 4 7.22689 4H11.9664H20.0336H24.7731C26.5553 4 28 5.4046 28 7.13725V10.0784V20.8627C28 22.5954 26.5553 24 24.7731 24H20.0336H11.9664H7.22689C5.44473 24 4 22.5954 4 20.8627V10.0784V7.13725Z\" fill=\"#E8ECFF\"/>\n<path d=\"M4 10.0784V20.8627C4 22.5954 5.44473 24 7.22689 24H11.9664M4 10.0784V7.13725C4 5.4046 5.44473 4 7.22689 4H11.9664M4 10.0784H28M11.9664 4H20.0336M11.9664 4L11.9664 24M20.0336 4H24.7731C26.5553 4 28 5.4046 28 7.13725V10.0784M20.0336 4L20.0336 24M28 10.0784V20.8627C28 22.5954 26.5553 24 24.7731 24H20.0336M20.0336 24H11.9664\" stroke=\"#5C41FF\"/>\n<path d=\"M32.4524 23.98C32.4524 24.9649 32.2584 25.9402 31.8815 26.8501C31.5046 27.7601 30.9521 28.5869 30.2557 29.2833C29.5593 29.9797 28.7325 30.5322 27.8225 30.9091C26.9126 31.286 25.9373 31.48 24.9524 31.48C23.9675 31.48 22.9922 31.286 22.0823 30.9091C21.1723 30.5322 20.3455 29.9797 19.6491 29.2833C19.2538 28.888 18.9049 28.4507 18.6081 27.98C18.3821 27.6215 18.1863 27.2436 18.0233 26.8501C17.8044 26.3217 17.6472 25.7712 17.5539 25.2097C17.4865 24.8042 17.4524 24.3929 17.4524 23.98C17.4524 22.7124 17.7733 21.478 18.37 20.3852C18.7097 19.7631 19.1389 19.1869 19.6491 18.6767C20.4181 17.9077 21.337 17.3229 22.337 16.9508C22.8877 16.7459 23.4629 16.6055 24.0513 16.5343C24.3488 16.4983 24.6497 16.48 24.9524 16.48C25.2254 16.48 25.4968 16.4949 25.7656 16.5242C27.4557 16.7085 29.0422 17.4632 30.2557 18.6767C31.6622 20.0832 32.4524 21.9909 32.4524 23.98Z\" fill=\"#5C41FF\" stroke=\"white\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M25 20.75C25.2655 20.75 25.4808 20.9652 25.4808 21.2308V23.5192H27.7692C28.0348 23.5192 28.25 23.7345 28.25 24C28.25 24.2655 28.0348 24.4808 27.7692 24.4808H25.4808V26.7692C25.4808 27.0347 25.2655 27.25 25 27.25C24.7345 27.25 24.5192 27.0347 24.5192 26.7692V24.4808H22.2308C21.9652 24.4808 21.75 24.2655 21.75 24C21.75 23.7345 21.9652 23.5192 22.2308 23.5192H24.5192V21.2308C24.5192 20.9652 24.7345 20.75 25 20.75Z\" fill=\"white\"/>\n</svg>\n",
+      "indicator": "",
+      "description": "",
+      "deletable": true,
+      "config": {
+        "activityName": "DataTableInsert",
+        "activityGroup": "DataTables",
+        "activityType": "SIMPLE",
+        "name": "InsertAudit",
+        "description": "",
+        "dataTable": "dt:{\"id\":\"vYNunaomflQXkcatdRHpr\",\"name\":\"ap_audit_log\"}",
+        "ttl": 2160,
+        "columns": [
+          {
+            "name": "eventId",
+            "isKey": true
+          },
+          {
+            "name": "invoiceId",
+            "isKey": false
+          },
+          {
+            "name": "fromStatus",
+            "isKey": false
+          },
+          {
+            "name": "toStatus",
+            "isKey": false
+          },
+          {
+            "name": "note",
+            "isKey": false
+          },
+          {
+            "name": "at",
+            "isKey": false
+          }
+        ],
+        "output": "",
+        "isCustomType": true,
+        "activityStatus": "APPROVED",
+        "config.name": "InsertAudit",
+        "sourceSchemas": [
+          "wZuUzqmFmzCxZancQcVoa",
+          "iGShISdvsJNZdbgNHqXbd",
+          "BNGmCQeimiFFnGFNIYOeX",
+          "VoepPdHausKXOjmewwxKw"
+        ]
+      },
+      "activityCluster": null
+    },
+    {
+      "id": "NTfedOUXnkRXPVencEfpT",
+      "stepName": "Response400",
+      "stepType": "SIMPLE",
+      "icon": "<svg width=\"37\" height=\"36\" viewBox=\"0 0 37 36\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M21.9378 19.9571V15.5781L14.0781 23.2413L21.9378 30.9044V26.416C27.5518 26.416 31.4816 28.1676 34.2887 31.9992C33.1658 26.5255 29.7974 21.0518 21.9378 19.9571Z\" fill=\"#415FFF\"/>\n<path d=\"M8 13L16 13\" stroke=\"#415FFF\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n <path d=\"M8 17H13\" stroke=\"#415FFF\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M14.1185 26.4181L9.02673 29.4737V25.6842H6.50041C5.49538 25.6842 4.53151 25.285 3.82085 24.5743C3.11018 23.8636 2.71094 22.8998 2.71094 21.8947V11.7895C2.71094 10.7844 3.11018 9.82058 3.82085 9.10991C4.53151 8.39925 5.49538 8 6.50041 8H21.6583C22.6633 8 23.6272 8.39925 24.3379 9.10991C25.0485 9.82058 25.4478 10.7844 25.4478 11.7895V18.1053\" fill=\"#415FFF\" fill-opacity=\"0.12\"/>\n <path d=\"M14.1185 26.4181L9.02673 29.4737V25.6842H6.50041C5.49538 25.6842 4.53151 25.285 3.82085 24.5743C3.11018 23.8636 2.71094 22.8998 2.71094 21.8947V11.7895C2.71094 10.7844 3.11018 9.82058 3.82085 9.10991C4.53151 8.39925 5.49538 8 6.50041 8H21.6583C22.6633 8 23.6272 8.39925 24.3379 9.10991C25.0485 9.82058 25.4478 10.7844 25.4478 11.7895V18.1053\" stroke=\"#415FFF\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
+      "indicator": "",
+      "description": "",
+      "deletable": true,
+      "config": {
+        "activityName": "Response",
+        "activityGroup": "Common",
+        "activityType": "SIMPLE",
+        "name": "Response400",
+        "description": "",
+        "stream": false,
+        "streamResource": "ref:{\"id\":\"\",\"name\":\"\"}",
+        "output": "",
+        "activityStatus": "APPROVED",
+        "showHttpFormSelectionPanel": false,
+        "config.name": "Response400",
+        "sourceSchemas": [
+          "VoepPdHausKXOjmewwxKw"
+        ]
       }
     },
     {
       "id": "VoepPdHausKXOjmewwxKw",
       "stepName": "RESTService",
       "stepType": "EVENT_SOURCE",
-      "icon": "",
+      "icon": "<svg width=\"36\" height=\"36\" viewBox=\"0 0 36 36\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M17.998 32.5C25.4539 32.5 31.498 26.4558 31.498 19C31.498 11.5442 25.4539 5.5 17.998 5.5C10.5422 5.5 4.49805 11.5442 4.49805 19C4.49805 26.4558 10.5422 32.5 17.998 32.5Z\" fill=\"#415FFF\" fill-opacity=\"0.12\" stroke=\"#415FFF\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M5.26953 14.5H30.7318\" stroke=\"#415FFF\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M5.26953 23.5039H30.7316\" stroke=\"#415FFF\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M18.002 32.1346C21.1086 32.1346 23.627 26.2527 23.627 18.997C23.627 11.7413 21.1086 5.85938 18.002 5.85938C14.8954 5.85938 12.377 11.7413 12.377 18.997C12.377 26.2527 14.8954 32.1346 18.002 32.1346Z\" stroke=\"#415FFF\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<g clip-path=\"url(#clip0_13875_175920)\">\n<path d=\"M26.9792 10.5312C26.4327 9.40545 26.2497 8.38287 26.4343 7.48992C26.6573 6.4118 27.4057 5.52515 28.6608 4.85109L27.78 3.037L33.0321 4.3951L30.851 9.36214L29.9753 7.5586C29.208 7.95698 28.6755 8.35426 28.3126 8.79667C27.9205 9.27472 27.7231 9.80047 27.5469 10.4429L27.3268 11.2469L26.9792 10.5312Z\" fill=\"#415FFF\"/>\n</g>\n<defs>\n<clipPath id=\"clip0_13875_175920\">\n<rect width=\"10\" height=\"10\" fill=\"white\" transform=\"translate(22.375 4.36719) rotate(-25.8977)\"/>\n</clipPath>\n</defs>\n</svg>\n",
       "indicator": "",
       "description": "",
       "deletable": true,
@@ -58,28 +320,290 @@
         "sourceSchemas": []
       },
       "activityCluster": null
+    },
+    {
+      "id": "vsGyenENHHZfuafjGZSGB",
+      "stepName": "Response",
+      "stepType": "SIMPLE",
+      "icon": "<svg width=\"37\" height=\"36\" viewBox=\"0 0 37 36\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M21.9378 19.9571V15.5781L14.0781 23.2413L21.9378 30.9044V26.416C27.5518 26.416 31.4816 28.1676 34.2887 31.9992C33.1658 26.5255 29.7974 21.0518 21.9378 19.9571Z\" fill=\"#415FFF\"/>\n<path d=\"M8 13L16 13\" stroke=\"#415FFF\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n <path d=\"M8 17H13\" stroke=\"#415FFF\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M14.1185 26.4181L9.02673 29.4737V25.6842H6.50041C5.49538 25.6842 4.53151 25.285 3.82085 24.5743C3.11018 23.8636 2.71094 22.8998 2.71094 21.8947V11.7895C2.71094 10.7844 3.11018 9.82058 3.82085 9.10991C4.53151 8.39925 5.49538 8 6.50041 8H21.6583C22.6633 8 23.6272 8.39925 24.3379 9.10991C25.0485 9.82058 25.4478 10.7844 25.4478 11.7895V18.1053\" fill=\"#415FFF\" fill-opacity=\"0.12\"/>\n <path d=\"M14.1185 26.4181L9.02673 29.4737V25.6842H6.50041C5.49538 25.6842 4.53151 25.285 3.82085 24.5743C3.11018 23.8636 2.71094 22.8998 2.71094 21.8947V11.7895C2.71094 10.7844 3.11018 9.82058 3.82085 9.10991C4.53151 8.39925 5.49538 8 6.50041 8H21.6583C22.6633 8 23.6272 8.39925 24.3379 9.10991C25.0485 9.82058 25.4478 10.7844 25.4478 11.7895V18.1053\" stroke=\"#415FFF\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
+      "indicator": "",
+      "description": "",
+      "deletable": true,
+      "config": {
+        "stream": false,
+        "streamResource": "ref:{\"id\":\"\",\"name\":\"\"}",
+        "activityType": "SIMPLE",
+        "activityGroup": "Common",
+        "activityName": "Response",
+        "activityStatus": "APPROVED",
+        "showHttpFormSelectionPanel": false,
+        "name": "Response",
+        "config.name": "Response",
+        "sourceSchemas": [
+          "MGELtczblfXprwvtthFaw",
+          "wZuUzqmFmzCxZancQcVoa",
+          "iGShISdvsJNZdbgNHqXbd",
+          "BNGmCQeimiFFnGFNIYOeX",
+          "VoepPdHausKXOjmewwxKw"
+        ]
+      },
+      "activityCluster": null
+    },
+    {
+      "id": "wZuUzqmFmzCxZancQcVoa",
+      "stepName": "InsertInvoice",
+      "stepType": "SIMPLE",
+      "icon": "<svg width=\"34\" height=\"34\" viewBox=\"0 0 34 34\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M4 7.13725C4 5.4046 5.44473 4 7.22689 4H11.9664H20.0336H24.7731C26.5553 4 28 5.4046 28 7.13725V10.0784V20.8627C28 22.5954 26.5553 24 24.7731 24H20.0336H11.9664H7.22689C5.44473 24 4 22.5954 4 20.8627V10.0784V7.13725Z\" fill=\"#E8ECFF\"/>\n<path d=\"M4 10.0784V20.8627C4 22.5954 5.44473 24 7.22689 24H11.9664M4 10.0784V7.13725C4 5.4046 5.44473 4 7.22689 4H11.9664M4 10.0784H28M11.9664 4H20.0336M11.9664 4L11.9664 24M20.0336 4H24.7731C26.5553 4 28 5.4046 28 7.13725V10.0784M20.0336 4L20.0336 24M28 10.0784V20.8627C28 22.5954 26.5553 24 24.7731 24H20.0336M20.0336 24H11.9664\" stroke=\"#5C41FF\"/>\n<path d=\"M32.4524 23.98C32.4524 24.9649 32.2584 25.9402 31.8815 26.8501C31.5046 27.7601 30.9521 28.5869 30.2557 29.2833C29.5593 29.9797 28.7325 30.5322 27.8225 30.9091C26.9126 31.286 25.9373 31.48 24.9524 31.48C23.9675 31.48 22.9922 31.286 22.0823 30.9091C21.1723 30.5322 20.3455 29.9797 19.6491 29.2833C19.2538 28.888 18.9049 28.4507 18.6081 27.98C18.3821 27.6215 18.1863 27.2436 18.0233 26.8501C17.8044 26.3217 17.6472 25.7712 17.5539 25.2097C17.4865 24.8042 17.4524 24.3929 17.4524 23.98C17.4524 22.7124 17.7733 21.478 18.37 20.3852C18.7097 19.7631 19.1389 19.1869 19.6491 18.6767C20.4181 17.9077 21.337 17.3229 22.337 16.9508C22.8877 16.7459 23.4629 16.6055 24.0513 16.5343C24.3488 16.4983 24.6497 16.48 24.9524 16.48C25.2254 16.48 25.4968 16.4949 25.7656 16.5242C27.4557 16.7085 29.0422 17.4632 30.2557 18.6767C31.6622 20.0832 32.4524 21.9909 32.4524 23.98Z\" fill=\"#5C41FF\" stroke=\"white\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M25 20.75C25.2655 20.75 25.4808 20.9652 25.4808 21.2308V23.5192H27.7692C28.0348 23.5192 28.25 23.7345 28.25 24C28.25 24.2655 28.0348 24.4808 27.7692 24.4808H25.4808V26.7692C25.4808 27.0347 25.2655 27.25 25 27.25C24.7345 27.25 24.5192 27.0347 24.5192 26.7692V24.4808H22.2308C21.9652 24.4808 21.75 24.2655 21.75 24C21.75 23.7345 21.9652 23.5192 22.2308 23.5192H24.5192V21.2308C24.5192 20.9652 24.7345 20.75 25 20.75Z\" fill=\"white\"/>\n</svg>\n",
+      "indicator": "",
+      "description": "",
+      "deletable": true,
+      "config": {
+        "activityName": "DataTableInsert",
+        "activityGroup": "DataTables",
+        "activityType": "SIMPLE",
+        "name": "InsertInvoice",
+        "description": "",
+        "dataTable": "dt:{\"id\":\"iZLDueduscbKzDLoIQJTO\",\"name\":\"ap_invoices\"}",
+        "ttl": 2160,
+        "columns": [
+          {
+            "name": "invoiceId",
+            "isKey": true
+          },
+          {
+            "name": "vendorId",
+            "isKey": false
+          },
+          {
+            "name": "invoiceNumber",
+            "isKey": false
+          },
+          {
+            "name": "poNumber",
+            "isKey": false
+          },
+          {
+            "name": "amount",
+            "isKey": false
+          },
+          {
+            "name": "currency",
+            "isKey": false
+          },
+          {
+            "name": "status",
+            "isKey": false
+          },
+          {
+            "name": "route",
+            "isKey": false
+          },
+          {
+            "name": "matchStatus",
+            "isKey": false
+          },
+          {
+            "name": "approver",
+            "isKey": false
+          },
+          {
+            "name": "reason",
+            "isKey": false
+          },
+          {
+            "name": "createdAt",
+            "isKey": false
+          },
+          {
+            "name": "updatedAt",
+            "isKey": false
+          }
+        ],
+        "output": "",
+        "isCustomType": true,
+        "activityStatus": "APPROVED",
+        "config.name": "InsertInvoice",
+        "sourceSchemas": [
+          "VoepPdHausKXOjmewwxKw",
+          "BNGmCQeimiFFnGFNIYOeX",
+          "iGShISdvsJNZdbgNHqXbd"
+        ]
+      },
+      "activityCluster": null
+    },
+    {
+      "id": "XCyemzUPNBHnSMSSDoYqy",
+      "stepName": "End_2",
+      "stepType": "END",
+      "icon": "<svg width=\"36\" height=\"36\" viewBox=\"0 0 36 36\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path opacity=\"0.2\" d=\"M18.002 4.5C15.3319 4.5 12.7218 5.29176 10.5018 6.77516C8.2817 8.25856 6.55137 10.367 5.52959 12.8338C4.5078 15.3006 4.24046 18.015 4.76136 20.6337C5.28226 23.2525 6.56801 25.6579 8.45602 27.5459C10.344 29.434 12.7495 30.7197 15.3682 31.2406C17.987 31.7615 20.7014 31.4942 23.1682 30.4724C25.635 29.4506 27.7434 27.7203 29.2268 25.5002C30.7102 23.2801 31.502 20.67 31.502 18C31.502 16.2272 31.1528 14.4717 30.4743 12.8338C29.7959 11.1959 28.8015 9.70765 27.5479 8.45405C26.2943 7.20046 24.8061 6.20606 23.1682 5.52762C21.5303 4.84918 19.7748 4.5 18.002 4.5V4.5ZM21.377 21.375H14.627V14.625H21.377V21.375Z\" fill=\"#F25757\"/>\n <path d=\"M18.002 31.5C25.4578 31.5 31.502 25.4558 31.502 18C31.502 10.5442 25.4578 4.5 18.002 4.5C10.5461 4.5 4.50195 10.5442 4.50195 18C4.50195 25.4558 10.5461 31.5 18.002 31.5Z\" stroke=\"#F25757\" stroke-miterlimit=\"10\"/>\n<path d=\"M21.373 14.625H14.623V21.375H21.373V14.625Z\" stroke=\"#F25757\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>",
+      "indicator": "",
+      "description": "This activity is for scheduling.",
+      "deletable": true,
+      "config": {
+        "name": "End_2",
+        "description": "",
+        "activityType": "END",
+        "activityGroup": "Common",
+        "activityName": "End",
+        "activityStatus": "APPROVED",
+        "showHttpFormSelectionPanel": false,
+        "config.name": "End_2",
+        "sourceSchemas": [
+          "aVwHgXuIkhaVFLMnmqvxr",
+          "BNGmCQeimiFFnGFNIYOeX",
+          "VoepPdHausKXOjmewwxKw"
+        ]
+      }
     }
   ],
   "transitions": [
     {
-      "id": "iguqRXLecWvyCULLHxGSL",
+      "id": "aVNcaLIluFVcjPfqILhIA",
+      "from": "wZuUzqmFmzCxZancQcVoa",
+      "to": "MGELtczblfXprwvtthFaw",
+      "handleMap": {
+        "source": "wZuUzqmFmzCxZancQcVoa_2",
+        "target": "MGELtczblfXprwvtthFaw_1"
+      },
+      "name": "",
+      "description": "",
+      "type": "DEFAULT",
+      "lineType": "step",
+      "lineColor": "#6C707E"
+    },
+    {
+      "id": "fUjZMKwujCwUeuOpxKMHm",
       "from": "VoepPdHausKXOjmewwxKw",
-      "to": "LwLNjFFtItnIKaCjUItcv",
+      "to": "NTfedOUXnkRXPVencEfpT",
       "handleMap": {
         "source": "VoepPdHausKXOjmewwxKw_1",
-        "target": "LwLNjFFtItnIKaCjUItcv_1"
+        "target": "NTfedOUXnkRXPVencEfpT_1"
+      },
+      "name": "",
+      "description": "",
+      "type": "SUCCESS_NO_MATCHING_CONDITION",
+      "lineType": "step",
+      "lineColor": "#8c8c8c"
+    },
+    {
+      "id": "hhNRqIBKvlcsiUxgqBaGi",
+      "from": "MGELtczblfXprwvtthFaw",
+      "to": "vsGyenENHHZfuafjGZSGB",
+      "handleMap": {
+        "source": "MGELtczblfXprwvtthFaw_2",
+        "target": "vsGyenENHHZfuafjGZSGB_1"
+      },
+      "name": "",
+      "description": "",
+      "type": "DEFAULT",
+      "lineType": "step",
+      "lineColor": "#6C707E"
+    },
+    {
+      "id": "KxJjBkwHqpezHLfYxhwzA",
+      "from": "VoepPdHausKXOjmewwxKw",
+      "to": "BNGmCQeimiFFnGFNIYOeX",
+      "handleMap": {
+        "source": "VoepPdHausKXOjmewwxKw_1",
+        "target": "BNGmCQeimiFFnGFNIYOeX_1"
+      },
+      "name": "",
+      "description": "",
+      "type": "SUCCESS_MATCHING_CONDITION",
+      "lineType": "step",
+      "lineColor": "#8c8c8c",
+      "condition": "$.RESTService.body.vendorId != \"\" and $.RESTService.body.invoiceNumber != \"\" and $.RESTService.body.amount > 0"
+    },
+    {
+      "id": "ptIEoosFYpMayDAPvvMEB",
+      "from": "aVwHgXuIkhaVFLMnmqvxr",
+      "to": "XCyemzUPNBHnSMSSDoYqy",
+      "handleMap": {
+        "source": "aVwHgXuIkhaVFLMnmqvxr_2",
+        "target": "XCyemzUPNBHnSMSSDoYqy_1"
       },
       "name": "",
       "description": "",
       "type": "DEFAULT",
       "lineType": "step",
       "lineColor": "#8c8c8c"
+    },
+    {
+      "id": "qjEmratFbsiHgSZiJdlCB",
+      "from": "NTfedOUXnkRXPVencEfpT",
+      "to": "lXzMRmtkvrEydqmjOThqZ",
+      "handleMap": {
+        "source": "NTfedOUXnkRXPVencEfpT_2",
+        "target": "lXzMRmtkvrEydqmjOThqZ_1"
+      },
+      "name": "",
+      "description": "",
+      "type": "DEFAULT",
+      "lineType": "step",
+      "lineColor": "#8c8c8c"
+    },
+    {
+      "id": "UdpGmWmsWTiumnjiJhHLj",
+      "from": "BNGmCQeimiFFnGFNIYOeX",
+      "to": "iGShISdvsJNZdbgNHqXbd",
+      "handleMap": {
+        "source": "BNGmCQeimiFFnGFNIYOeX_2",
+        "target": "iGShISdvsJNZdbgNHqXbd_1"
+      },
+      "name": "",
+      "description": "",
+      "type": "SUCCESS_NO_MATCHING_CONDITION",
+      "lineType": "step",
+      "lineColor": "#8c8c8c"
+    },
+    {
+      "id": "UPdAlQfebwiyYwDIYDcAw",
+      "from": "vsGyenENHHZfuafjGZSGB",
+      "to": "aYMhodMVCWfUhNgkulOMQ",
+      "handleMap": {
+        "source": "vsGyenENHHZfuafjGZSGB_2",
+        "target": "aYMhodMVCWfUhNgkulOMQ_1"
+      },
+      "name": "",
+      "description": "",
+      "type": "DEFAULT",
+      "lineType": "step",
+      "lineColor": "#6C707E"
+    },
+    {
+      "id": "xvbtdNUsrkgjNdmlWSPYX",
+      "from": "iGShISdvsJNZdbgNHqXbd",
+      "to": "wZuUzqmFmzCxZancQcVoa",
+      "handleMap": {
+        "source": "iGShISdvsJNZdbgNHqXbd_2",
+        "target": "wZuUzqmFmzCxZancQcVoa_1"
+      },
+      "name": "",
+      "description": "",
+      "type": "DEFAULT",
+      "lineType": "step",
+      "lineColor": "#6C707E"
+    },
+    {
+      "id": "ydFhUCGgMuSjddROzrScx",
+      "from": "BNGmCQeimiFFnGFNIYOeX",
+      "to": "aVwHgXuIkhaVFLMnmqvxr",
+      "handleMap": {
+        "source": "BNGmCQeimiFFnGFNIYOeX_2",
+        "target": "aVwHgXuIkhaVFLMnmqvxr_1"
+      },
+      "name": "",
+      "description": "",
+      "type": "SUCCESS_MATCHING_CONDITION",
+      "lineType": "step",
+      "lineColor": "#8c8c8c",
+      "condition": "$.DataTableQuery.dtQueryOutput.numRecords > 0"
     }
   ],
   "diagram": {
     "VoepPdHausKXOjmewwxKw": {
-      "x": 16,
-      "y": 48,
+      "x": 0,
+      "y": 0,
       "handles": [
         {
           "type": "source",
@@ -90,23 +614,582 @@
       "sourcePosition": "right",
       "targetPosition": null
     },
-    "LwLNjFFtItnIKaCjUItcv": {
-      "x": 512,
-      "y": 48,
+    "NTfedOUXnkRXPVencEfpT": {
+      "x": 160,
+      "y": -16,
       "handles": [
         {
           "type": "source",
           "position": "left",
-          "id": "LwLNjFFtItnIKaCjUItcv_1"
+          "id": "NTfedOUXnkRXPVencEfpT_1"
+        },
+        {
+          "type": "source",
+          "position": "right",
+          "id": "NTfedOUXnkRXPVencEfpT_2"
         }
       ],
-      "sourcePosition": null,
+      "sourcePosition": "right",
+      "targetPosition": "left"
+    },
+    "BNGmCQeimiFFnGFNIYOeX": {
+      "x": 160,
+      "y": 144,
+      "handles": [
+        {
+          "position": "left",
+          "type": "source",
+          "id": "BNGmCQeimiFFnGFNIYOeX_1"
+        },
+        {
+          "position": "right",
+          "type": "source",
+          "id": "BNGmCQeimiFFnGFNIYOeX_2"
+        }
+      ],
+      "sourcePosition": "right",
+      "targetPosition": "left"
+    },
+    "lXzMRmtkvrEydqmjOThqZ": {
+      "x": 320,
+      "y": 0,
+      "handles": [
+        {
+          "type": "source",
+          "position": "left",
+          "id": "lXzMRmtkvrEydqmjOThqZ_1"
+        }
+      ],
+      "sourcePosition": "right",
+      "targetPosition": "left"
+    },
+    "aYMhodMVCWfUhNgkulOMQ": {
+      "x": 960,
+      "y": 288,
+      "handles": [
+        {
+          "type": "source",
+          "position": "left",
+          "id": "aYMhodMVCWfUhNgkulOMQ_1"
+        }
+      ],
+      "sourcePosition": "right",
+      "targetPosition": "left"
+    },
+    "aVwHgXuIkhaVFLMnmqvxr": {
+      "x": 320,
+      "y": 144,
+      "handles": [
+        {
+          "type": "source",
+          "position": "left",
+          "id": "aVwHgXuIkhaVFLMnmqvxr_1"
+        },
+        {
+          "type": "source",
+          "position": "right",
+          "id": "aVwHgXuIkhaVFLMnmqvxr_2"
+        }
+      ],
+      "sourcePosition": "right",
+      "targetPosition": "left"
+    },
+    "XCyemzUPNBHnSMSSDoYqy": {
+      "x": 480,
+      "y": 160,
+      "handles": [
+        {
+          "type": "source",
+          "position": "left",
+          "id": "XCyemzUPNBHnSMSSDoYqy_1"
+        }
+      ],
+      "sourcePosition": "right",
+      "targetPosition": "left"
+    },
+    "iGShISdvsJNZdbgNHqXbd": {
+      "x": 320,
+      "y": 288,
+      "handles": [
+        {
+          "type": "target",
+          "position": "left",
+          "id": "iGShISdvsJNZdbgNHqXbd_1"
+        },
+        {
+          "type": "source",
+          "position": "right",
+          "id": "iGShISdvsJNZdbgNHqXbd_2"
+        }
+      ],
+      "sourcePosition": "right",
+      "targetPosition": "left"
+    },
+    "wZuUzqmFmzCxZancQcVoa": {
+      "x": 480,
+      "y": 288,
+      "handles": [
+        {
+          "type": "target",
+          "position": "left",
+          "id": "wZuUzqmFmzCxZancQcVoa_1"
+        },
+        {
+          "type": "source",
+          "position": "right",
+          "id": "wZuUzqmFmzCxZancQcVoa_2"
+        }
+      ],
+      "sourcePosition": "right",
+      "targetPosition": "left"
+    },
+    "MGELtczblfXprwvtthFaw": {
+      "x": 640,
+      "y": 288,
+      "handles": [
+        {
+          "type": "target",
+          "position": "left",
+          "id": "MGELtczblfXprwvtthFaw_1"
+        },
+        {
+          "type": "source",
+          "position": "right",
+          "id": "MGELtczblfXprwvtthFaw_2"
+        }
+      ],
+      "sourcePosition": "right",
+      "targetPosition": "left"
+    },
+    "vsGyenENHHZfuafjGZSGB": {
+      "x": 800,
+      "y": 288,
+      "handles": [
+        {
+          "type": "target",
+          "position": "left",
+          "id": "vsGyenENHHZfuafjGZSGB_1"
+        },
+        {
+          "type": "source",
+          "position": "right",
+          "id": "vsGyenENHHZfuafjGZSGB_2"
+        }
+      ],
+      "sourcePosition": "right",
       "targetPosition": "left"
     }
   },
-  "mappings": {},
+  "mappings": {
+    "NTfedOUXnkRXPVencEfpT": {
+      "metaInfo": {
+        "id": "NTfedOUXnkRXPVencEfpT",
+        "versionInfo": {
+          "version": "1.0.0"
+        },
+        "name": "Response400",
+        "description": ""
+      },
+      "mappings": {
+        "Response400": {
+          "statusCode": "400",
+          "body": {
+            "__expr__": "parseJson('{\"code\":\"INVALID_INVOICE\",\"message\":\"The invoice is missing required fields or has an invalid amount.\"}')"
+          }
+        }
+      },
+      "attributes": {}
+    },
+    "aVwHgXuIkhaVFLMnmqvxr": {
+      "metaInfo": {
+        "id": "aVwHgXuIkhaVFLMnmqvxr",
+        "versionInfo": {
+          "version": "1.0.0"
+        },
+        "name": "Response409",
+        "description": ""
+      },
+      "mappings": {
+        "Response409": {
+          "statusCode": "409",
+          "body": {
+            "__expr__": "parseJson('{\"code\":\"DUPLICATE_INVOICE\",\"message\":\"This invoice number was already submitted for this vendor.\"}')"
+          }
+        }
+      },
+      "attributes": {}
+    },
+    "iGShISdvsJNZdbgNHqXbd": {
+      "metaInfo": {
+        "id": "iGShISdvsJNZdbgNHqXbd",
+        "versionInfo": {
+          "version": "1.0.0"
+        },
+        "name": "Mapper",
+        "description": ""
+      },
+      "mappings": {
+        "Mapper": {
+          "invoiceId": "generateGuid()",
+          "vendorId": "$.RESTService.body.vendorId",
+          "invoiceNumber": "$.RESTService.body.invoiceNumber",
+          "poNumber": "$.RESTService.body.poNumber",
+          "amount": "$.RESTService.body.amount",
+          "currency": "$.RESTService.body.currency",
+          "status": "\"RECEIVED\"",
+          "createdAt": "nowAsDateTime(\"yyyy-MM-dd'T'HH:mm:ss.SSSXXX\", 'UTC')",
+          "updatedAt": "nowAsDateTime(\"yyyy-MM-dd'T'HH:mm:ss.SSSXXX\", 'UTC')"
+        }
+      },
+      "attributes": {}
+    },
+    "wZuUzqmFmzCxZancQcVoa": {
+      "metaInfo": {
+        "id": "wZuUzqmFmzCxZancQcVoa",
+        "versionInfo": {
+          "version": "1.0.0"
+        },
+        "name": "InsertInvoice",
+        "description": ""
+      },
+      "mappings": {
+        "InsertInvoice": {
+          "records": [
+            {
+              "invoiceId": "$.Mapper.invoiceId",
+              "vendorId": "$.Mapper.vendorId",
+              "invoiceNumber": "$.Mapper.invoiceNumber",
+              "poNumber": "$.Mapper.poNumber",
+              "amount": "$.Mapper.amount",
+              "currency": "$.Mapper.currency",
+              "status": "$.Mapper.status",
+              "createdAt": "nowAsDateTime(\"yyyy-MM-dd'T'HH:mm:ss.SSSXXX\", 'UTC')",
+              "updatedAt": "nowAsDateTime(\"yyyy-MM-dd'T'HH:mm:ss.SSSXXX\", 'UTC')",
+              "__arrayItemName__": "record"
+            }
+          ]
+        }
+      },
+      "attributes": {}
+    }
+  },
   "notes": [],
   "config": {
     "name": "New Workflow"
-  }
+  },
+  "__tableMetadata": [
+    {
+      "id": "iZLDueduscbKzDLoIQJTO",
+      "name": "ap_invoices",
+      "type": "datatable",
+      "metadata": {
+        "name": "ap_invoices",
+        "id": "iZLDueduscbKzDLoIQJTO",
+        "revision": 2,
+        "description": "The invoice record. Status drives everything",
+        "createdAt": "2026-11-30T15:53:35.477Z",
+        "updatedAt": "2026-11-30T18:52:05.725035535Z",
+        "itemType": "data-table",
+        "ttl": 2160,
+        "columns": [
+          {
+            "id": "eDksjvnhszPDzGwtAoJrg",
+            "name": "invoiceId",
+            "type": "string",
+            "description": "",
+            "primaryKey": true,
+            "mask": false
+          },
+          {
+            "id": "RYTHTfsJhDDHxKKWXgpKw",
+            "name": "vendorId",
+            "type": "string",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "fYYMPTcqFkEwTvCTgRqAn",
+            "name": "invoiceNumber",
+            "type": "string",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "nzalNVAUCwoSvYFUniDhZ",
+            "name": "poNumber",
+            "type": "string",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "XwlQPUFZgnQfsacVKYtQY",
+            "name": "amount",
+            "type": "number",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "lFLDWRdTmkbFYfjYTHauF",
+            "name": "currency",
+            "type": "string",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "vDUSzlKwKYtXLFpohSXim",
+            "name": "status",
+            "type": "boolean",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "fueCWspXMFBxOpcaDFmkn",
+            "name": "route",
+            "type": "string",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "rSszyfOARlysthZzHKYyr",
+            "name": "matchStatus",
+            "type": "string",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "gvyVTiCCWXBaNeCzbVkjC",
+            "name": "approver",
+            "type": "string",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "qledXrUYJQMSXAvsAtvne",
+            "name": "reason",
+            "type": "string",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "JQvuiblPllyYioWFgtwFN",
+            "name": "createdAt",
+            "type": "string",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "yAtNAphVWXgvYVvDfEEnB",
+            "name": "updatedAt",
+            "type": "string",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          }
+        ],
+        "rows": [],
+        "published": true
+      }
+    },
+    {
+      "id": "vYNunaomflQXkcatdRHpr",
+      "name": "ap_audit_log",
+      "type": "datatable",
+      "metadata": {
+        "name": "ap_audit_log",
+        "id": "vYNunaomflQXkcatdRHpr",
+        "revision": 2,
+        "description": "Status-change trail",
+        "createdAt": "2026-11-30T15:53:55.054Z",
+        "updatedAt": "2026-11-30T18:52:17.708896336Z",
+        "itemType": "data-table",
+        "ttl": 2160,
+        "columns": [
+          {
+            "id": "gIBXxIBVYpdMnoTLeWwFk",
+            "name": "eventId",
+            "type": "string",
+            "description": "",
+            "primaryKey": true,
+            "mask": false
+          },
+          {
+            "id": "ahWVzfCXfEIhDdtMwrGBR",
+            "name": "invoiceId",
+            "type": "string",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "PgqAlAJRhKZCCLWzfGaIV",
+            "name": "fromStatus",
+            "type": "string",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "vyTAstYJARkGRoWmqvjmT",
+            "name": "toStatus",
+            "type": "string",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "YofXbHLneqTcOCpLvQiqA",
+            "name": "note",
+            "type": "string",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "rZKLNKENCfnHuEIvDXOUV",
+            "name": "at",
+            "type": "string",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          }
+        ],
+        "rows": [],
+        "published": true
+      }
+    },
+    {
+      "id": "iZLDueduscbKzDLoIQJTO",
+      "name": "ap_invoices",
+      "type": "datatable",
+      "metadata": {
+        "name": "ap_invoices",
+        "id": "iZLDueduscbKzDLoIQJTO",
+        "revision": 2,
+        "description": "The invoice record. Status drives everything",
+        "createdAt": "2026-11-30T15:53:35.477Z",
+        "updatedAt": "2026-11-30T18:52:05.725035535Z",
+        "itemType": "data-table",
+        "ttl": 2160,
+        "columns": [
+          {
+            "id": "eDksjvnhszPDzGwtAoJrg",
+            "name": "invoiceId",
+            "type": "string",
+            "description": "",
+            "primaryKey": true,
+            "mask": false
+          },
+          {
+            "id": "RYTHTfsJhDDHxKKWXgpKw",
+            "name": "vendorId",
+            "type": "string",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "fYYMPTcqFkEwTvCTgRqAn",
+            "name": "invoiceNumber",
+            "type": "string",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "nzalNVAUCwoSvYFUniDhZ",
+            "name": "poNumber",
+            "type": "string",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "XwlQPUFZgnQfsacVKYtQY",
+            "name": "amount",
+            "type": "number",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "lFLDWRdTmkbFYfjYTHauF",
+            "name": "currency",
+            "type": "string",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "vDUSzlKwKYtXLFpohSXim",
+            "name": "status",
+            "type": "boolean",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "fueCWspXMFBxOpcaDFmkn",
+            "name": "route",
+            "type": "string",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "rSszyfOARlysthZzHKYyr",
+            "name": "matchStatus",
+            "type": "string",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "gvyVTiCCWXBaNeCzbVkjC",
+            "name": "approver",
+            "type": "string",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "qledXrUYJQMSXAvsAtvne",
+            "name": "reason",
+            "type": "string",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "JQvuiblPllyYioWFgtwFN",
+            "name": "createdAt",
+            "type": "string",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "yAtNAphVWXgvYVvDfEEnB",
+            "name": "updatedAt",
+            "type": "string",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          }
+        ],
+        "rows": [],
+        "published": true
+      }
+    }
+  ]
 }
