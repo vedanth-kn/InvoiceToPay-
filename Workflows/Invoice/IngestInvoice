@@ -4,7 +4,7 @@
   "workflowName": "IngestInvoice",
   "itemType": "workflow",
   "appId": "OWRuzwnpbdpZSGJTxyfyG",
-  "folderId": "EUZDWpdfKqIeEQTXjTCPe",
+  "folderId": "KvRbCJlWtHefxLhlEYOxb",
   "type": "ORCHESTRATION",
   "version": "0.0.1",
   "steps": [
@@ -256,10 +256,10 @@
         "activityStatus": "APPROVED",
         "config.name": "InsertAudit",
         "sourceSchemas": [
-          "wZuUzqmFmzCxZancQcVoa",
-          "iGShISdvsJNZdbgNHqXbd",
+          "VoepPdHausKXOjmewwxKw",
           "BNGmCQeimiFFnGFNIYOeX",
-          "VoepPdHausKXOjmewwxKw"
+          "iGShISdvsJNZdbgNHqXbd",
+          "wZuUzqmFmzCxZancQcVoa"
         ]
       },
       "activityCluster": null
@@ -323,28 +323,30 @@
     },
     {
       "id": "vsGyenENHHZfuafjGZSGB",
-      "stepName": "Response",
+      "stepName": "Response202",
       "stepType": "SIMPLE",
       "icon": "<svg width=\"37\" height=\"36\" viewBox=\"0 0 37 36\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M21.9378 19.9571V15.5781L14.0781 23.2413L21.9378 30.9044V26.416C27.5518 26.416 31.4816 28.1676 34.2887 31.9992C33.1658 26.5255 29.7974 21.0518 21.9378 19.9571Z\" fill=\"#415FFF\"/>\n<path d=\"M8 13L16 13\" stroke=\"#415FFF\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n <path d=\"M8 17H13\" stroke=\"#415FFF\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M14.1185 26.4181L9.02673 29.4737V25.6842H6.50041C5.49538 25.6842 4.53151 25.285 3.82085 24.5743C3.11018 23.8636 2.71094 22.8998 2.71094 21.8947V11.7895C2.71094 10.7844 3.11018 9.82058 3.82085 9.10991C4.53151 8.39925 5.49538 8 6.50041 8H21.6583C22.6633 8 23.6272 8.39925 24.3379 9.10991C25.0485 9.82058 25.4478 10.7844 25.4478 11.7895V18.1053\" fill=\"#415FFF\" fill-opacity=\"0.12\"/>\n <path d=\"M14.1185 26.4181L9.02673 29.4737V25.6842H6.50041C5.49538 25.6842 4.53151 25.285 3.82085 24.5743C3.11018 23.8636 2.71094 22.8998 2.71094 21.8947V11.7895C2.71094 10.7844 3.11018 9.82058 3.82085 9.10991C4.53151 8.39925 5.49538 8 6.50041 8H21.6583C22.6633 8 23.6272 8.39925 24.3379 9.10991C25.0485 9.82058 25.4478 10.7844 25.4478 11.7895V18.1053\" stroke=\"#415FFF\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
       "indicator": "",
       "description": "",
       "deletable": true,
       "config": {
+        "activityName": "Response",
+        "activityGroup": "Common",
+        "activityType": "SIMPLE",
+        "name": "Response202",
+        "description": "",
         "stream": false,
         "streamResource": "ref:{\"id\":\"\",\"name\":\"\"}",
-        "activityType": "SIMPLE",
-        "activityGroup": "Common",
-        "activityName": "Response",
+        "output": "",
         "activityStatus": "APPROVED",
         "showHttpFormSelectionPanel": false,
-        "name": "Response",
-        "config.name": "Response",
+        "config.name": "Response202",
         "sourceSchemas": [
-          "MGELtczblfXprwvtthFaw",
-          "wZuUzqmFmzCxZancQcVoa",
-          "iGShISdvsJNZdbgNHqXbd",
+          "VoepPdHausKXOjmewwxKw",
           "BNGmCQeimiFFnGFNIYOeX",
-          "VoepPdHausKXOjmewwxKw"
+          "iGShISdvsJNZdbgNHqXbd",
+          "wZuUzqmFmzCxZancQcVoa",
+          "MGELtczblfXprwvtthFaw"
         ]
       },
       "activityCluster": null
@@ -601,32 +603,32 @@
     }
   ],
   "diagram": {
-    "VoepPdHausKXOjmewwxKw": {
-      "x": 0,
-      "y": 0,
-      "handles": [
-        {
-          "type": "source",
-          "position": "right",
-          "id": "VoepPdHausKXOjmewwxKw_1"
-        }
-      ],
-      "sourcePosition": "right",
-      "targetPosition": null
-    },
-    "NTfedOUXnkRXPVencEfpT": {
-      "x": 160,
-      "y": -16,
+    "aVwHgXuIkhaVFLMnmqvxr": {
+      "x": 320,
+      "y": 144,
       "handles": [
         {
           "type": "source",
           "position": "left",
-          "id": "NTfedOUXnkRXPVencEfpT_1"
+          "id": "aVwHgXuIkhaVFLMnmqvxr_1"
         },
         {
           "type": "source",
           "position": "right",
-          "id": "NTfedOUXnkRXPVencEfpT_2"
+          "id": "aVwHgXuIkhaVFLMnmqvxr_2"
+        }
+      ],
+      "sourcePosition": "right",
+      "targetPosition": "left"
+    },
+    "aYMhodMVCWfUhNgkulOMQ": {
+      "x": 960,
+      "y": 288,
+      "handles": [
+        {
+          "type": "source",
+          "position": "left",
+          "id": "aYMhodMVCWfUhNgkulOMQ_1"
         }
       ],
       "sourcePosition": "right",
@@ -650,63 +652,6 @@
       "sourcePosition": "right",
       "targetPosition": "left"
     },
-    "lXzMRmtkvrEydqmjOThqZ": {
-      "x": 320,
-      "y": 0,
-      "handles": [
-        {
-          "type": "source",
-          "position": "left",
-          "id": "lXzMRmtkvrEydqmjOThqZ_1"
-        }
-      ],
-      "sourcePosition": "right",
-      "targetPosition": "left"
-    },
-    "aYMhodMVCWfUhNgkulOMQ": {
-      "x": 960,
-      "y": 288,
-      "handles": [
-        {
-          "type": "source",
-          "position": "left",
-          "id": "aYMhodMVCWfUhNgkulOMQ_1"
-        }
-      ],
-      "sourcePosition": "right",
-      "targetPosition": "left"
-    },
-    "aVwHgXuIkhaVFLMnmqvxr": {
-      "x": 320,
-      "y": 144,
-      "handles": [
-        {
-          "type": "source",
-          "position": "left",
-          "id": "aVwHgXuIkhaVFLMnmqvxr_1"
-        },
-        {
-          "type": "source",
-          "position": "right",
-          "id": "aVwHgXuIkhaVFLMnmqvxr_2"
-        }
-      ],
-      "sourcePosition": "right",
-      "targetPosition": "left"
-    },
-    "XCyemzUPNBHnSMSSDoYqy": {
-      "x": 480,
-      "y": 160,
-      "handles": [
-        {
-          "type": "source",
-          "position": "left",
-          "id": "XCyemzUPNBHnSMSSDoYqy_1"
-        }
-      ],
-      "sourcePosition": "right",
-      "targetPosition": "left"
-    },
     "iGShISdvsJNZdbgNHqXbd": {
       "x": 320,
       "y": 288,
@@ -725,19 +670,14 @@
       "sourcePosition": "right",
       "targetPosition": "left"
     },
-    "wZuUzqmFmzCxZancQcVoa": {
-      "x": 480,
-      "y": 288,
+    "lXzMRmtkvrEydqmjOThqZ": {
+      "x": 320,
+      "y": 0,
       "handles": [
         {
-          "type": "target",
-          "position": "left",
-          "id": "wZuUzqmFmzCxZancQcVoa_1"
-        },
-        {
           "type": "source",
-          "position": "right",
-          "id": "wZuUzqmFmzCxZancQcVoa_2"
+          "position": "left",
+          "id": "lXzMRmtkvrEydqmjOThqZ_1"
         }
       ],
       "sourcePosition": "right",
@@ -761,6 +701,37 @@
       "sourcePosition": "right",
       "targetPosition": "left"
     },
+    "NTfedOUXnkRXPVencEfpT": {
+      "x": 160,
+      "y": -16,
+      "handles": [
+        {
+          "type": "source",
+          "position": "left",
+          "id": "NTfedOUXnkRXPVencEfpT_1"
+        },
+        {
+          "type": "source",
+          "position": "right",
+          "id": "NTfedOUXnkRXPVencEfpT_2"
+        }
+      ],
+      "sourcePosition": "right",
+      "targetPosition": "left"
+    },
+    "VoepPdHausKXOjmewwxKw": {
+      "x": 0,
+      "y": 0,
+      "handles": [
+        {
+          "type": "source",
+          "position": "right",
+          "id": "VoepPdHausKXOjmewwxKw_1"
+        }
+      ],
+      "sourcePosition": "right",
+      "targetPosition": null
+    },
     "vsGyenENHHZfuafjGZSGB": {
       "x": 800,
       "y": 288,
@@ -774,6 +745,37 @@
           "type": "source",
           "position": "right",
           "id": "vsGyenENHHZfuafjGZSGB_2"
+        }
+      ],
+      "sourcePosition": "right",
+      "targetPosition": "left"
+    },
+    "wZuUzqmFmzCxZancQcVoa": {
+      "x": 480,
+      "y": 288,
+      "handles": [
+        {
+          "type": "target",
+          "position": "left",
+          "id": "wZuUzqmFmzCxZancQcVoa_1"
+        },
+        {
+          "type": "source",
+          "position": "right",
+          "id": "wZuUzqmFmzCxZancQcVoa_2"
+        }
+      ],
+      "sourcePosition": "right",
+      "targetPosition": "left"
+    },
+    "XCyemzUPNBHnSMSSDoYqy": {
+      "x": 480,
+      "y": 160,
+      "handles": [
+        {
+          "type": "source",
+          "position": "left",
+          "id": "XCyemzUPNBHnSMSSDoYqy_1"
         }
       ],
       "sourcePosition": "right",
@@ -871,6 +873,50 @@
         }
       },
       "attributes": {}
+    },
+    "MGELtczblfXprwvtthFaw": {
+      "metaInfo": {
+        "id": "MGELtczblfXprwvtthFaw",
+        "versionInfo": {
+          "version": "1.0.0"
+        },
+        "name": "InsertAudit",
+        "description": ""
+      },
+      "mappings": {
+        "InsertAudit": {
+          "records": [
+            {
+              "eventId": "generateGuid()",
+              "invoiceId": "$.Mapper.invoiceId",
+              "toStatus": "\"RECEIVED\"",
+              "note": "\"Invoice received\"",
+              "at": "$.Mapper.createdAt",
+              "__arrayItemName__": "record"
+            }
+          ]
+        }
+      },
+      "attributes": {}
+    },
+    "vsGyenENHHZfuafjGZSGB": {
+      "metaInfo": {
+        "id": "vsGyenENHHZfuafjGZSGB",
+        "versionInfo": {
+          "version": "1.0.0"
+        },
+        "name": "Response202",
+        "description": ""
+      },
+      "mappings": {
+        "Response202": {
+          "statusCode": "202",
+          "body": {
+            "__expr__": "parseJson(concat('{\"invoiceId\":\"', $.Mapper.invoiceId, '\",\"status\":\"RECEIVED\",\"message\":\"Invoice accepted for processing.\"}'))"
+          }
+        }
+      },
+      "attributes": {}
     }
   },
   "notes": [],
@@ -885,10 +931,10 @@
       "metadata": {
         "name": "ap_invoices",
         "id": "iZLDueduscbKzDLoIQJTO",
-        "revision": 2,
+        "revision": 3,
         "description": "The invoice record. Status drives everything",
         "createdAt": "2026-11-30T15:53:35.477Z",
-        "updatedAt": "2026-11-30T18:52:05.725035535Z",
+        "updatedAt": "2026-12-01T15:15:40.344135513Z",
         "itemType": "data-table",
         "ttl": 2160,
         "columns": [
@@ -943,7 +989,7 @@
           {
             "id": "vDUSzlKwKYtXLFpohSXim",
             "name": "status",
-            "type": "boolean",
+            "type": "string",
             "description": "",
             "primaryKey": false,
             "mask": false
@@ -1075,10 +1121,10 @@
       "metadata": {
         "name": "ap_invoices",
         "id": "iZLDueduscbKzDLoIQJTO",
-        "revision": 2,
+        "revision": 3,
         "description": "The invoice record. Status drives everything",
         "createdAt": "2026-11-30T15:53:35.477Z",
-        "updatedAt": "2026-11-30T18:52:05.725035535Z",
+        "updatedAt": "2026-12-01T15:15:40.344135513Z",
         "itemType": "data-table",
         "ttl": 2160,
         "columns": [
@@ -1133,7 +1179,7 @@
           {
             "id": "vDUSzlKwKYtXLFpohSXim",
             "name": "status",
-            "type": "boolean",
+            "type": "string",
             "description": "",
             "primaryKey": false,
             "mask": false
