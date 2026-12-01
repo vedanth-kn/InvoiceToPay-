@@ -1,0 +1,562 @@
+{
+  "id": "aRFHQWsZDpyNtJzdFqCEg",
+  "name": "MockERP",
+  "workflowName": "MockERP",
+  "itemType": "workflow",
+  "appId": "OWRuzwnpbdpZSGJTxyfyG",
+  "folderId": "XktwjULEdYzfyWyRxyTIE",
+  "type": "ORCHESTRATION",
+  "version": "0.0.1",
+  "steps": [
+    {
+      "id": "cXFtSXRBEPpWIFYEUPnTD",
+      "stepName": "End",
+      "stepType": "END",
+      "icon": "",
+      "indicator": "",
+      "description": "",
+      "deletable": true,
+      "config": {
+        "activityType": "END",
+        "activityName": "End",
+        "activityGroup": "Common",
+        "name": "End",
+        "sourceSchemas": [
+          "omRrVWRwyxxRmhVnDfNeT",
+          "RbZmUmNnhGOqLIaerJaZn",
+          "nqlrdbScZdHFSlGrQkcOT",
+          "mwObvEQimInRCxexnkRpC"
+        ],
+        "config.name": "End"
+      }
+    },
+    {
+      "id": "mwObvEQimInRCxexnkRpC",
+      "stepName": "RESTService",
+      "stepType": "EVENT_SOURCE",
+      "icon": "",
+      "indicator": "",
+      "description": "",
+      "deletable": true,
+      "config": {
+        "activityName": "RESTService",
+        "activityGroup": "HTTP",
+        "activityType": "EVENT_SOURCE",
+        "name": "RESTService",
+        "description": "",
+        "path": "/erp/payables",
+        "method": [
+          "POST"
+        ],
+        "allowedMediaTypes": [
+          "application/json"
+        ],
+        "headers": [],
+        "queryParams": [],
+        "pathParams": [],
+        "output": "awLSkXiZzhfWeqawugCCo",
+        "activityStatus": "APPROVED",
+        "showHttpFormSelectionPanel": false,
+        "config.name": "RESTService",
+        "sourceSchemas": []
+      },
+      "activityCluster": null
+    },
+    {
+      "id": "nqlrdbScZdHFSlGrQkcOT",
+      "stepName": "Mapper",
+      "stepType": "SIMPLE",
+      "icon": "",
+      "indicator": "",
+      "description": "",
+      "deletable": true,
+      "config": {
+        "activityName": "Mapper",
+        "activityGroup": "Common",
+        "activityType": "SIMPLE",
+        "name": "Mapper",
+        "description": "",
+        "includeNullValues": false,
+        "includeEmptyValues": false,
+        "output": "",
+        "activityStatus": "APPROVED",
+        "config.name": "Mapper",
+        "sourceSchemas": [
+          "mwObvEQimInRCxexnkRpC"
+        ],
+        "targetSchema": "CQDDYydEqLkZIqwFibyFa"
+      },
+      "activityCluster": null
+    },
+    {
+      "id": "omRrVWRwyxxRmhVnDfNeT",
+      "stepName": "Response",
+      "stepType": "SIMPLE",
+      "icon": "",
+      "indicator": "",
+      "description": "",
+      "deletable": true,
+      "config": {
+        "activityName": "Response",
+        "activityGroup": "Common",
+        "activityType": "SIMPLE",
+        "name": "Response",
+        "description": "",
+        "stream": false,
+        "streamResource": "ref:{\"id\":\"\",\"name\":\"\"}",
+        "output": "",
+        "activityStatus": "APPROVED",
+        "showHttpFormSelectionPanel": false,
+        "config.name": "Response",
+        "sourceSchemas": [
+          "RbZmUmNnhGOqLIaerJaZn",
+          "nqlrdbScZdHFSlGrQkcOT",
+          "mwObvEQimInRCxexnkRpC"
+        ]
+      },
+      "activityCluster": null
+    },
+    {
+      "id": "QkNqMfBtFrSIPwGkCdbZu",
+      "stepName": "End_1",
+      "stepType": "END",
+      "icon": "",
+      "indicator": "",
+      "description": "This activity is for scheduling.",
+      "deletable": true,
+      "config": {
+        "name": "End_1",
+        "description": "",
+        "activityType": "END",
+        "activityGroup": "Common",
+        "activityName": "End",
+        "activityStatus": "APPROVED",
+        "showHttpFormSelectionPanel": true,
+        "config.name": "End_1",
+        "sourceSchemas": [
+          "rVpeBfLJEnHuyFQwGaSfS",
+          "mwObvEQimInRCxexnkRpC"
+        ]
+      }
+    },
+    {
+      "id": "RbZmUmNnhGOqLIaerJaZn",
+      "stepName": "DataTableInsert",
+      "stepType": "SIMPLE",
+      "icon": "",
+      "indicator": "",
+      "description": "",
+      "deletable": true,
+      "config": {
+        "activityName": "DataTableInsert",
+        "activityGroup": "DataTables",
+        "activityType": "SIMPLE",
+        "name": "DataTableInsert",
+        "description": "",
+        "dataTable": "dt:{\"id\":\"VNcSDJwZHqBXHmWmKYxZb\",\"name\":\"ap_ledger\"}",
+        "ttl": 2160,
+        "columns": [
+          {
+            "name": "ledgerId",
+            "isKey": true
+          },
+          {
+            "name": "invoiceId",
+            "isKey": false
+          },
+          {
+            "name": "vendorId",
+            "isKey": false
+          },
+          {
+            "name": "amount",
+            "isKey": false
+          },
+          {
+            "name": "postedAt",
+            "isKey": false
+          }
+        ],
+        "output": "",
+        "isCustomType": true,
+        "activityStatus": "APPROVED",
+        "config.name": "DataTableInsert",
+        "sourceSchemas": [
+          "mwObvEQimInRCxexnkRpC",
+          "nqlrdbScZdHFSlGrQkcOT"
+        ]
+      },
+      "activityCluster": null
+    },
+    {
+      "id": "rVpeBfLJEnHuyFQwGaSfS",
+      "stepName": "Response503",
+      "stepType": "SIMPLE",
+      "icon": "",
+      "indicator": "",
+      "description": "",
+      "deletable": true,
+      "config": {
+        "activityName": "Response",
+        "activityGroup": "Common",
+        "activityType": "SIMPLE",
+        "name": "Response503",
+        "description": "",
+        "stream": false,
+        "streamResource": "ref:{\"id\":\"\",\"name\":\"\"}",
+        "output": "",
+        "activityStatus": "APPROVED",
+        "showHttpFormSelectionPanel": false,
+        "config.name": "Response503",
+        "sourceSchemas": [
+          "mwObvEQimInRCxexnkRpC"
+        ]
+      },
+      "activityCluster": null
+    }
+  ],
+  "transitions": [
+    {
+      "id": "FTEtAPwlLVhVAoEksZjio",
+      "from": "mwObvEQimInRCxexnkRpC",
+      "to": "nqlrdbScZdHFSlGrQkcOT",
+      "handleMap": {
+        "source": "mwObvEQimInRCxexnkRpC_1",
+        "target": "nqlrdbScZdHFSlGrQkcOT_1"
+      },
+      "name": "",
+      "description": "",
+      "type": "SUCCESS_MATCHING_CONDITION",
+      "lineType": "step",
+      "lineColor": "#8c8c8c",
+      "condition": "$.RESTService.body.amount != 100.13"
+    },
+    {
+      "id": "KXTzClwQSJDXtKwOKRljM",
+      "from": "nqlrdbScZdHFSlGrQkcOT",
+      "to": "RbZmUmNnhGOqLIaerJaZn",
+      "handleMap": {
+        "source": "nqlrdbScZdHFSlGrQkcOT_2",
+        "target": "RbZmUmNnhGOqLIaerJaZn_1"
+      },
+      "name": "",
+      "description": "",
+      "type": "DEFAULT",
+      "lineType": "step",
+      "lineColor": "#6C707E"
+    },
+    {
+      "id": "mXOwQnizMBSqFbdlzQXwq",
+      "from": "rVpeBfLJEnHuyFQwGaSfS",
+      "to": "QkNqMfBtFrSIPwGkCdbZu",
+      "handleMap": {
+        "source": "rVpeBfLJEnHuyFQwGaSfS_2",
+        "target": "QkNqMfBtFrSIPwGkCdbZu_1"
+      },
+      "name": "",
+      "description": "",
+      "type": "DEFAULT",
+      "lineType": "step",
+      "lineColor": "#8c8c8c"
+    },
+    {
+      "id": "qEOuYeUUMVwmYGRfDJbfy",
+      "from": "RbZmUmNnhGOqLIaerJaZn",
+      "to": "omRrVWRwyxxRmhVnDfNeT",
+      "handleMap": {
+        "source": "RbZmUmNnhGOqLIaerJaZn_2",
+        "target": "omRrVWRwyxxRmhVnDfNeT_1"
+      },
+      "name": "",
+      "description": "",
+      "type": "DEFAULT",
+      "lineType": "step",
+      "lineColor": "#8c8c8c"
+    },
+    {
+      "id": "UwrulXVDovdejnJPjlnVY",
+      "from": "omRrVWRwyxxRmhVnDfNeT",
+      "to": "cXFtSXRBEPpWIFYEUPnTD",
+      "handleMap": {
+        "source": "omRrVWRwyxxRmhVnDfNeT_2",
+        "target": "cXFtSXRBEPpWIFYEUPnTD_1"
+      },
+      "name": "",
+      "description": "",
+      "type": "DEFAULT",
+      "lineType": "step",
+      "lineColor": "#6C707E"
+    },
+    {
+      "id": "wnxMeCoEccUDPZFKvcYXC",
+      "from": "mwObvEQimInRCxexnkRpC",
+      "to": "rVpeBfLJEnHuyFQwGaSfS",
+      "handleMap": {
+        "source": "mwObvEQimInRCxexnkRpC_1",
+        "target": "rVpeBfLJEnHuyFQwGaSfS_1"
+      },
+      "name": "",
+      "description": "",
+      "type": "SUCCESS_NO_MATCHING_CONDITION",
+      "lineType": "step",
+      "lineColor": "#8c8c8c"
+    }
+  ],
+  "diagram": {
+    "mwObvEQimInRCxexnkRpC": {
+      "x": 16,
+      "y": 48,
+      "handles": [
+        {
+          "type": "source",
+          "position": "right",
+          "id": "mwObvEQimInRCxexnkRpC_1"
+        }
+      ],
+      "sourcePosition": "right",
+      "targetPosition": null
+    },
+    "cXFtSXRBEPpWIFYEUPnTD": {
+      "x": 672,
+      "y": 48,
+      "handles": [
+        {
+          "type": "source",
+          "position": "left",
+          "id": "cXFtSXRBEPpWIFYEUPnTD_1"
+        }
+      ],
+      "sourcePosition": null,
+      "targetPosition": "left"
+    },
+    "RbZmUmNnhGOqLIaerJaZn": {
+      "x": 344,
+      "y": 48,
+      "handles": [
+        {
+          "type": "target",
+          "position": "left",
+          "id": "RbZmUmNnhGOqLIaerJaZn_1"
+        },
+        {
+          "type": "source",
+          "position": "right",
+          "id": "RbZmUmNnhGOqLIaerJaZn_2"
+        }
+      ],
+      "sourcePosition": "right",
+      "targetPosition": "left"
+    },
+    "omRrVWRwyxxRmhVnDfNeT": {
+      "x": 508,
+      "y": 48,
+      "handles": [
+        {
+          "type": "target",
+          "position": "left",
+          "id": "omRrVWRwyxxRmhVnDfNeT_1"
+        },
+        {
+          "type": "source",
+          "position": "right",
+          "id": "omRrVWRwyxxRmhVnDfNeT_2"
+        }
+      ],
+      "sourcePosition": "right",
+      "targetPosition": "left"
+    },
+    "nqlrdbScZdHFSlGrQkcOT": {
+      "x": 180,
+      "y": 48,
+      "handles": [
+        {
+          "type": "target",
+          "position": "left",
+          "id": "nqlrdbScZdHFSlGrQkcOT_1"
+        },
+        {
+          "type": "source",
+          "position": "right",
+          "id": "nqlrdbScZdHFSlGrQkcOT_2"
+        }
+      ],
+      "sourcePosition": "right",
+      "targetPosition": "left"
+    },
+    "rVpeBfLJEnHuyFQwGaSfS": {
+      "x": 288,
+      "y": 224,
+      "handles": [
+        {
+          "type": "target",
+          "position": "left",
+          "id": "rVpeBfLJEnHuyFQwGaSfS_1"
+        },
+        {
+          "type": "source",
+          "position": "right",
+          "id": "rVpeBfLJEnHuyFQwGaSfS_2"
+        }
+      ],
+      "sourcePosition": "right",
+      "targetPosition": "left"
+    },
+    "QkNqMfBtFrSIPwGkCdbZu": {
+      "x": 496,
+      "y": 224,
+      "handles": [
+        {
+          "type": "source",
+          "position": "left",
+          "id": "QkNqMfBtFrSIPwGkCdbZu_1"
+        }
+      ],
+      "sourcePosition": "right",
+      "targetPosition": "left"
+    }
+  },
+  "mappings": {
+    "RbZmUmNnhGOqLIaerJaZn": {
+      "metaInfo": {
+        "id": "RbZmUmNnhGOqLIaerJaZn",
+        "versionInfo": {
+          "version": "1.0.0"
+        },
+        "name": "DataTableInsert",
+        "description": ""
+      },
+      "mappings": {
+        "DataTableInsert": {
+          "records": [
+            {
+              "ledgerId": "$.Mapper.ledgerId",
+              "postedAt": "$.Mapper.postedAt",
+              "__arrayItemName__": "record"
+            }
+          ]
+        }
+      },
+      "attributes": {}
+    },
+    "nqlrdbScZdHFSlGrQkcOT": {
+      "metaInfo": {
+        "id": "nqlrdbScZdHFSlGrQkcOT",
+        "versionInfo": {
+          "version": "1.0.0"
+        },
+        "name": "Mapper",
+        "description": ""
+      },
+      "mappings": {
+        "Mapper": {
+          "ledgerId": "generateGuid()",
+          "status": "\"POSTED\"",
+          "postedAt": "nowAsDateTime(\"yyyy-MM-dd'T'HH:mm:ss.SSSXXX\", 'UTC')"
+        }
+      },
+      "attributes": {}
+    },
+    "omRrVWRwyxxRmhVnDfNeT": {
+      "metaInfo": {
+        "id": "omRrVWRwyxxRmhVnDfNeT",
+        "versionInfo": {
+          "version": "1.0.0"
+        },
+        "name": "Response",
+        "description": ""
+      },
+      "mappings": {
+        "Response": {
+          "body": {
+            "__expr__": "parseJson(concat('{\"ledgerId\":\"', $.Mapper.ledgerId, '\",\"status\":\"POSTED\",\"postedAt\":\"', $.Mapper.postedAt, '\"}'))"
+          }
+        }
+      },
+      "attributes": {}
+    },
+    "rVpeBfLJEnHuyFQwGaSfS": {
+      "metaInfo": {
+        "id": "rVpeBfLJEnHuyFQwGaSfS",
+        "versionInfo": {
+          "version": "1.0.0"
+        },
+        "name": "Response",
+        "description": ""
+      },
+      "mappings": {
+        "Response503": {
+          "statusCode": "503",
+          "body": {
+            "__expr__": "parseJson('{\"code\":\"ERP_UNAVAILABLE\",\"message\":\"ERP is temporarily unavailable\"}')"
+          }
+        }
+      },
+      "attributes": {}
+    }
+  },
+  "notes": [],
+  "config": {
+    "name": "New Workflow"
+  },
+  "__tableMetadata": [
+    {
+      "id": "VNcSDJwZHqBXHmWmKYxZb",
+      "name": "ap_ledger",
+      "type": "datatable",
+      "metadata": {
+        "name": "ap_ledger",
+        "id": "VNcSDJwZHqBXHmWmKYxZb",
+        "revision": 4,
+        "description": "The fake ERP's books",
+        "createdAt": "2026-11-30T15:52:50.274Z",
+        "updatedAt": "2026-11-30T18:47:40.047967934Z",
+        "itemType": "data-table",
+        "ttl": 2160,
+        "columns": [
+          {
+            "id": "ohuPpKUZPKDDhyJFdKZJq",
+            "name": "ledgerId",
+            "type": "string",
+            "description": "",
+            "primaryKey": true,
+            "mask": false
+          },
+          {
+            "id": "oKTzEGxBnjGVXHcUlMLPQ",
+            "name": "invoiceId",
+            "type": "string",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "DJezujRoGVBNjUkpUpmQD",
+            "name": "vendorId",
+            "type": "string",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "zgFodBInofMeNwmszoBKv",
+            "name": "amount",
+            "type": "number",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          },
+          {
+            "id": "lwqXriSITNLcuHLhigvta",
+            "name": "postedAt",
+            "type": "string",
+            "description": "",
+            "primaryKey": false,
+            "mask": false
+          }
+        ],
+        "rows": [],
+        "published": true
+      }
+    }
+  ]
+}

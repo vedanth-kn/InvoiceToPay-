@@ -6,105 +6,37 @@
   "content": {
     "type": "json-schema",
     "destination": "source",
+    "schemaSource": "file",
+    "name": "ErpPayableRequest",
     "content": {
       "$schema": "https://json-schema.org/draft/2020-12/schema",
       "title": "ErpPayableRequest",
       "type": "object",
       "properties": {
-        "title": {
+        "invoiceId": {
           "type": "string",
-          "default": "",
-          "examples": [
-            "ErpPayableRequest"
-          ]
+          "default": ""
         },
-        "type": {
+        "vendorId": {
           "type": "string",
-          "default": "",
-          "examples": [
-            "object"
-          ]
+          "default": ""
         },
-        "properties": {
-          "type": "object",
-          "properties": {
-            "invoiceId": {
-              "type": "object",
-              "properties": {
-                "type": {
-                  "type": "string",
-                  "default": "",
-                  "examples": [
-                    "string"
-                  ]
-                }
-              },
-              "required": [
-                "type"
-              ]
-            },
-            "vendorId": {
-              "type": "object",
-              "properties": {
-                "type": {
-                  "type": "string",
-                  "default": "",
-                  "examples": [
-                    "string"
-                  ]
-                }
-              },
-              "required": [
-                "type"
-              ]
-            },
-            "amount": {
-              "type": "object",
-              "properties": {
-                "type": {
-                  "type": "string",
-                  "default": "",
-                  "examples": [
-                    "number"
-                  ]
-                }
-              },
-              "required": [
-                "type"
-              ]
-            },
-            "currency": {
-              "type": "object",
-              "properties": {
-                "type": {
-                  "type": "string",
-                  "default": "",
-                  "examples": [
-                    "string"
-                  ]
-                }
-              },
-              "required": [
-                "type"
-              ]
-            }
-          },
-          "required": [
-            "invoiceId",
-            "vendorId",
-            "amount",
-            "currency"
-          ]
+        "amount": {
+          "type": "number",
+          "default": 0
+        },
+        "currency": {
+          "type": "string",
+          "default": ""
         }
       },
       "required": [
-        "title",
-        "type",
-        "properties"
+        "invoiceId",
+        "vendorId",
+        "amount",
+        "currency"
       ]
-    },
-    "name": "ErpPayableRequest",
-    "schemaSource": "file"
+    }
   },
   "itemType": "appSchemas",
   "gitEnabled": true

@@ -4,246 +4,67 @@
   "content": {
     "type": "json-schema",
     "destination": "source",
-    "name": "InvoiceRequest",
     "schemaSource": "file",
+    "name": "InvoiceRequest",
     "content": {
-      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "$schema": "http://json-schema.org/draft-07/schema#",
       "title": "InvoiceRequest",
       "type": "object",
       "properties": {
-        "type": {
-          "type": "string",
-          "default": "",
-          "examples": [
-            "object"
-          ]
+        "vendorId": {
+          "type": "string"
         },
-        "required": {
+        "invoiceNumber": {
+          "type": "string"
+        },
+        "poNumber": {
+          "type": "string"
+        },
+        "amount": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "currency": {
+          "type": "string"
+        },
+        "invoiceDate": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "lines": {
           "type": "array",
           "items": {
-            "type": "string"
+            "type": "object",
+            "properties": {
+              "item": {
+                "type": "string"
+              },
+              "qty": {
+                "type": "number"
+              },
+              "unitPrice": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "item",
+              "qty",
+              "unitPrice"
+            ]
           }
-        },
-        "properties": {
-          "type": "object",
-          "properties": {
-            "vendorId": {
-              "type": "object",
-              "properties": {
-                "type": {
-                  "type": "string",
-                  "default": "",
-                  "examples": [
-                    "string"
-                  ]
-                }
-              },
-              "required": [
-                "type"
-              ]
-            },
-            "invoiceNumber": {
-              "type": "object",
-              "properties": {
-                "type": {
-                  "type": "string",
-                  "default": "",
-                  "examples": [
-                    "string"
-                  ]
-                }
-              },
-              "required": [
-                "type"
-              ]
-            },
-            "poNumber": {
-              "type": "object",
-              "properties": {
-                "type": {
-                  "type": "string",
-                  "default": "",
-                  "examples": [
-                    "string"
-                  ]
-                }
-              },
-              "required": [
-                "type"
-              ]
-            },
-            "amount": {
-              "type": "object",
-              "properties": {
-                "type": {
-                  "type": "string",
-                  "default": "",
-                  "examples": [
-                    "number"
-                  ]
-                },
-                "exclusiveMinimum": {
-                  "type": "number",
-                  "default": 0,
-                  "examples": [
-                    0
-                  ]
-                }
-              },
-              "required": [
-                "type",
-                "exclusiveMinimum"
-              ]
-            },
-            "currency": {
-              "type": "object",
-              "properties": {
-                "type": {
-                  "type": "string",
-                  "default": "",
-                  "examples": [
-                    "string"
-                  ]
-                }
-              },
-              "required": [
-                "type"
-              ]
-            },
-            "invoiceDate": {
-              "type": "object",
-              "properties": {
-                "type": {
-                  "type": "string",
-                  "default": "",
-                  "examples": [
-                    "string"
-                  ]
-                }
-              },
-              "required": [
-                "type"
-              ]
-            },
-            "description": {
-              "type": "object",
-              "properties": {
-                "type": {
-                  "type": "string",
-                  "default": "",
-                  "examples": [
-                    "string"
-                  ]
-                }
-              },
-              "required": [
-                "type"
-              ]
-            },
-            "lines": {
-              "type": "object",
-              "properties": {
-                "type": {
-                  "type": "string",
-                  "default": "",
-                  "examples": [
-                    "array"
-                  ]
-                },
-                "items": {
-                  "type": "object",
-                  "properties": {
-                    "type": {
-                      "type": "string",
-                      "default": "",
-                      "examples": [
-                        "object"
-                      ]
-                    },
-                    "properties": {
-                      "type": "object",
-                      "properties": {
-                        "item": {
-                          "type": "object",
-                          "properties": {
-                            "type": {
-                              "type": "string",
-                              "default": "",
-                              "examples": [
-                                "string"
-                              ]
-                            }
-                          },
-                          "required": [
-                            "type"
-                          ]
-                        },
-                        "qty": {
-                          "type": "object",
-                          "properties": {
-                            "type": {
-                              "type": "string",
-                              "default": "",
-                              "examples": [
-                                "number"
-                              ]
-                            }
-                          },
-                          "required": [
-                            "type"
-                          ]
-                        },
-                        "unitPrice": {
-                          "type": "object",
-                          "properties": {
-                            "type": {
-                              "type": "string",
-                              "default": "",
-                              "examples": [
-                                "number"
-                              ]
-                            }
-                          },
-                          "required": [
-                            "type"
-                          ]
-                        }
-                      },
-                      "required": [
-                        "item",
-                        "qty",
-                        "unitPrice"
-                      ]
-                    }
-                  },
-                  "required": [
-                    "type",
-                    "properties"
-                  ]
-                }
-              },
-              "required": [
-                "type",
-                "items"
-              ]
-            }
-          },
-          "required": [
-            "vendorId",
-            "invoiceNumber",
-            "poNumber",
-            "amount",
-            "currency",
-            "invoiceDate",
-            "description",
-            "lines"
-          ]
         }
       },
       "required": [
-        "type",
-        "required",
-        "properties"
+        "vendorId",
+        "invoiceNumber",
+        "poNumber",
+        "amount",
+        "currency",
+        "invoiceDate",
+        "description",
+        "lines"
       ]
     }
   },

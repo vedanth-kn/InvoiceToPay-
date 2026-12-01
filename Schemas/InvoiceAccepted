@@ -4,81 +4,29 @@
   "content": {
     "type": "json-schema",
     "destination": "source",
+    "schemaSource": "file",
+    "name": "InvoiceAccepted",
     "content": {
-      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "$schema": "http://json-schema.org/draft-07/schema#",
       "title": "InvoiceAccepted",
       "type": "object",
       "properties": {
-        "type": {
-          "type": "string",
-          "default": "",
-          "examples": [
-            "object"
-          ]
+        "invoiceId": {
+          "type": "string"
         },
-        "properties": {
-          "type": "object",
-          "properties": {
-            "invoiceId": {
-              "type": "object",
-              "properties": {
-                "type": {
-                  "type": "string",
-                  "default": "",
-                  "examples": [
-                    "string"
-                  ]
-                }
-              },
-              "required": [
-                "type"
-              ]
-            },
-            "status": {
-              "type": "object",
-              "properties": {
-                "type": {
-                  "type": "string",
-                  "default": "",
-                  "examples": [
-                    "string"
-                  ]
-                }
-              },
-              "required": [
-                "type"
-              ]
-            },
-            "message": {
-              "type": "object",
-              "properties": {
-                "type": {
-                  "type": "string",
-                  "default": "",
-                  "examples": [
-                    "string"
-                  ]
-                }
-              },
-              "required": [
-                "type"
-              ]
-            }
-          },
-          "required": [
-            "invoiceId",
-            "status",
-            "message"
-          ]
+        "status": {
+          "type": "string"
+        },
+        "message": {
+          "type": "string"
         }
       },
       "required": [
-        "type",
-        "properties"
+        "invoiceId",
+        "status",
+        "message"
       ]
-    },
-    "name": "InvoiceAccepted",
-    "schemaSource": "file"
+    }
   },
   "appId": "OWRuzwnpbdpZSGJTxyfyG",
   "folderId": "zjCOeENMKPJTTHZTvlbeT",
