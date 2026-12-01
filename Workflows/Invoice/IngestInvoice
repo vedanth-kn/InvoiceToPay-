@@ -1,0 +1,112 @@
+{
+  "id": "nksHdKQMAnpKUKKLgdmaJ",
+  "name": "IngestInvoice",
+  "workflowName": "IngestInvoice",
+  "itemType": "workflow",
+  "appId": "OWRuzwnpbdpZSGJTxyfyG",
+  "folderId": "cxnJYuCNwuGPApzssOLAH",
+  "type": "ORCHESTRATION",
+  "version": "0.0.1",
+  "steps": [
+    {
+      "id": "LwLNjFFtItnIKaCjUItcv",
+      "stepName": "End",
+      "stepType": "END",
+      "icon": "",
+      "indicator": "",
+      "description": "",
+      "deletable": true,
+      "config": {
+        "activityType": "END",
+        "activityName": "End",
+        "activityGroup": "Common",
+        "name": "End",
+        "sourceSchemas": [
+          "VoepPdHausKXOjmewwxKw"
+        ],
+        "config.name": "End"
+      }
+    },
+    {
+      "id": "VoepPdHausKXOjmewwxKw",
+      "stepName": "RESTService",
+      "stepType": "EVENT_SOURCE",
+      "icon": "",
+      "indicator": "",
+      "description": "",
+      "deletable": true,
+      "config": {
+        "activityName": "RESTService",
+        "activityGroup": "HTTP",
+        "activityType": "EVENT_SOURCE",
+        "name": "RESTService",
+        "description": "",
+        "path": "/invoices",
+        "method": [
+          "POST"
+        ],
+        "allowedMediaTypes": [
+          "application/json"
+        ],
+        "headers": [],
+        "queryParams": [],
+        "pathParams": [],
+        "output": "zrxlJUYmyboZLvLmzeyGj",
+        "activityStatus": "APPROVED",
+        "showHttpFormSelectionPanel": false,
+        "config.name": "RESTService",
+        "sourceSchemas": []
+      },
+      "activityCluster": null
+    }
+  ],
+  "transitions": [
+    {
+      "id": "iguqRXLecWvyCULLHxGSL",
+      "from": "VoepPdHausKXOjmewwxKw",
+      "to": "LwLNjFFtItnIKaCjUItcv",
+      "handleMap": {
+        "source": "VoepPdHausKXOjmewwxKw_1",
+        "target": "LwLNjFFtItnIKaCjUItcv_1"
+      },
+      "name": "",
+      "description": "",
+      "type": "DEFAULT",
+      "lineType": "step",
+      "lineColor": "#8c8c8c"
+    }
+  ],
+  "diagram": {
+    "VoepPdHausKXOjmewwxKw": {
+      "x": 16,
+      "y": 48,
+      "handles": [
+        {
+          "type": "source",
+          "position": "right",
+          "id": "VoepPdHausKXOjmewwxKw_1"
+        }
+      ],
+      "sourcePosition": "right",
+      "targetPosition": null
+    },
+    "LwLNjFFtItnIKaCjUItcv": {
+      "x": 512,
+      "y": 48,
+      "handles": [
+        {
+          "type": "source",
+          "position": "left",
+          "id": "LwLNjFFtItnIKaCjUItcv_1"
+        }
+      ],
+      "sourcePosition": null,
+      "targetPosition": "left"
+    }
+  },
+  "mappings": {},
+  "notes": [],
+  "config": {
+    "name": "New Workflow"
+  }
+}
