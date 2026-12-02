@@ -4,7 +4,7 @@
   "workflowName": "ProcessInvoice",
   "itemType": "workflow",
   "appId": "OWRuzwnpbdpZSGJTxyfyG",
-  "folderId": "FZeztwduEiYMLbdtWvBGS",
+  "folderId": "FzYSFDfAFyxARzPfMnJSo",
   "type": "ORCHESTRATION",
   "version": "0.0.1",
   "steps": [
@@ -59,14 +59,16 @@
             ]
           }
         ],
+        "orderBy": [],
         "isSummarize": false,
+        "aggregates": [],
         "output": "",
         "isCustomType": true,
         "activityStatus": "APPROVED",
         "config.name": "DataTableQuery_1",
         "sourceSchemas": [
-          "IxGBkwmVVXOKCbKpsLLVF",
-          "YlCbnElVpjAtjZYbxWHJo"
+          "YlCbnElVpjAtjZYbxWHJo",
+          "IxGBkwmVVXOKCbKpsLLVF"
         ]
       },
       "activityCluster": null
@@ -683,6 +685,24 @@
       "sourcePosition": "right",
       "targetPosition": "left"
     },
+    "gqJyHHFyDBOjDAFSxFrct": {
+      "x": 960,
+      "y": -16,
+      "handles": [
+        {
+          "type": "target",
+          "position": "left",
+          "id": "gqJyHHFyDBOjDAFSxFrct_1"
+        },
+        {
+          "type": "source",
+          "position": "right",
+          "id": "gqJyHHFyDBOjDAFSxFrct_2"
+        }
+      ],
+      "sourcePosition": "right",
+      "targetPosition": "left"
+    },
     "IxGBkwmVVXOKCbKpsLLVF": {
       "x": 160,
       "y": 0,
@@ -701,6 +721,24 @@
       "sourcePosition": "right",
       "targetPosition": "left"
     },
+    "KfCftdKcAyELHLvqtUNRM": {
+      "x": 1120,
+      "y": -16,
+      "handles": [
+        {
+          "type": "target",
+          "position": "left",
+          "id": "KfCftdKcAyELHLvqtUNRM_1"
+        },
+        {
+          "type": "source",
+          "position": "right",
+          "id": "KfCftdKcAyELHLvqtUNRM_2"
+        }
+      ],
+      "sourcePosition": "right",
+      "targetPosition": "left"
+    },
     "MkisURwwWflBZryyGeTzc": {
       "x": 1472,
       "y": 0,
@@ -714,36 +752,23 @@
       "sourcePosition": null,
       "targetPosition": "left"
     },
-    "UamUsruSxZrxSzjsvrQjK": {
-      "x": 480,
+    "NSjZmUPFpQQWbVzkqZSqY": {
+      "x": 1312,
       "y": 0,
       "handles": [
         {
           "type": "target",
           "position": "left",
-          "id": "UamUsruSxZrxSzjsvrQjK_1"
+          "id": "NSjZmUPFpQQWbVzkqZSqY_1"
         },
         {
           "type": "source",
           "position": "right",
-          "id": "UamUsruSxZrxSzjsvrQjK_2"
+          "id": "NSjZmUPFpQQWbVzkqZSqY_2"
         }
       ],
       "sourcePosition": "right",
       "targetPosition": "left"
-    },
-    "YlCbnElVpjAtjZYbxWHJo": {
-      "x": 0,
-      "y": 0,
-      "handles": [
-        {
-          "type": "source",
-          "position": "right",
-          "id": "YlCbnElVpjAtjZYbxWHJo_1"
-        }
-      ],
-      "sourcePosition": "right",
-      "targetPosition": null
     },
     "nUXqZZjKCOBdLUPvMQIRA": {
       "x": 640,
@@ -781,59 +806,36 @@
       "sourcePosition": "right",
       "targetPosition": "left"
     },
-    "gqJyHHFyDBOjDAFSxFrct": {
-      "x": 960,
-      "y": -16,
-      "handles": [
-        {
-          "type": "target",
-          "position": "left",
-          "id": "gqJyHHFyDBOjDAFSxFrct_1"
-        },
-        {
-          "type": "source",
-          "position": "right",
-          "id": "gqJyHHFyDBOjDAFSxFrct_2"
-        }
-      ],
-      "sourcePosition": "right",
-      "targetPosition": "left"
-    },
-    "KfCftdKcAyELHLvqtUNRM": {
-      "x": 1120,
-      "y": -16,
-      "handles": [
-        {
-          "type": "target",
-          "position": "left",
-          "id": "KfCftdKcAyELHLvqtUNRM_1"
-        },
-        {
-          "type": "source",
-          "position": "right",
-          "id": "KfCftdKcAyELHLvqtUNRM_2"
-        }
-      ],
-      "sourcePosition": "right",
-      "targetPosition": "left"
-    },
-    "NSjZmUPFpQQWbVzkqZSqY": {
-      "x": 1312,
+    "UamUsruSxZrxSzjsvrQjK": {
+      "x": 480,
       "y": 0,
       "handles": [
         {
           "type": "target",
           "position": "left",
-          "id": "NSjZmUPFpQQWbVzkqZSqY_1"
+          "id": "UamUsruSxZrxSzjsvrQjK_1"
         },
         {
           "type": "source",
           "position": "right",
-          "id": "NSjZmUPFpQQWbVzkqZSqY_2"
+          "id": "UamUsruSxZrxSzjsvrQjK_2"
         }
       ],
       "sourcePosition": "right",
       "targetPosition": "left"
+    },
+    "YlCbnElVpjAtjZYbxWHJo": {
+      "x": 0,
+      "y": 0,
+      "handles": [
+        {
+          "type": "source",
+          "position": "right",
+          "id": "YlCbnElVpjAtjZYbxWHJo_1"
+        }
+      ],
+      "sourcePosition": "right",
+      "targetPosition": null
     }
   },
   "mappings": {
@@ -870,7 +872,7 @@
         "DataTableQuery_1": {
           "conditions": {
             "group_1": {
-              "vendorId": "$.DataTableQuery.dtQueryOutput.records[0].vendorId"
+              "vendorId": "$.DataTableQuery.dtQueryOutput.records[1].vendorId"
             }
           }
         }
@@ -890,7 +892,7 @@
         "DataTableQuery_2": {
           "conditions": {
             "group_1": {
-              "poNumber": "$.DataTableQuery.dtQueryOutput.records[0].poNumber"
+              "poNumber": "$.DataTableQuery.dtQueryOutput.records[1].poNumber"
             }
           }
         }
