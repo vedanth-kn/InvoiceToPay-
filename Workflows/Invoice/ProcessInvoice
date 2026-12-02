@@ -4,7 +4,7 @@
   "workflowName": "ProcessInvoice",
   "itemType": "workflow",
   "appId": "OWRuzwnpbdpZSGJTxyfyG",
-  "folderId": "FzYSFDfAFyxARzPfMnJSo",
+  "folderId": "LqJvoQknxcGNLXgQYBOAq",
   "type": "ORCHESTRATION",
   "version": "0.0.1",
   "steps": [
@@ -353,28 +353,30 @@
       "description": "",
       "deletable": true,
       "config": {
+        "activityName": "Response",
+        "activityGroup": "Common",
+        "activityType": "SIMPLE",
+        "name": "Response",
+        "description": "",
         "stream": false,
         "streamResource": "ref:{\"id\":\"\",\"name\":\"\"}",
         "fileResponse.enabled": false,
+        "output": "",
         "fileResponse.storage": "SYSTEM",
         "fileResponse.resource": "ref:{\"id\":\"\",\"name\":\"\"}",
         "fileResponse.fileName": "$:{\"id\":{},\"name\":\"\"}",
-        "activityType": "SIMPLE",
-        "activityGroup": "Common",
-        "activityName": "Response",
         "activityStatus": "APPROVED",
         "showHttpFormSelectionPanel": false,
-        "name": "Response",
         "config.name": "Response",
         "sourceSchemas": [
-          "KfCftdKcAyELHLvqtUNRM",
-          "gqJyHHFyDBOjDAFSxFrct",
-          "RiBmfznYHTYRccRsJtucX",
-          "nUXqZZjKCOBdLUPvMQIRA",
-          "UamUsruSxZrxSzjsvrQjK",
-          "DVRRLeEPXYwqtfZPtRTfl",
+          "YlCbnElVpjAtjZYbxWHJo",
           "IxGBkwmVVXOKCbKpsLLVF",
-          "YlCbnElVpjAtjZYbxWHJo"
+          "DVRRLeEPXYwqtfZPtRTfl",
+          "UamUsruSxZrxSzjsvrQjK",
+          "nUXqZZjKCOBdLUPvMQIRA",
+          "RiBmfznYHTYRccRsJtucX",
+          "gqJyHHFyDBOjDAFSxFrct",
+          "KfCftdKcAyELHLvqtUNRM"
         ]
       },
       "activityCluster": null
@@ -990,6 +992,24 @@
               "__arrayItemName__": "record"
             }
           ]
+        }
+      },
+      "attributes": {}
+    },
+    "NSjZmUPFpQQWbVzkqZSqY": {
+      "metaInfo": {
+        "id": "NSjZmUPFpQQWbVzkqZSqY",
+        "versionInfo": {
+          "version": "1.0.0"
+        },
+        "name": "Response",
+        "description": ""
+      },
+      "mappings": {
+        "Response": {
+          "body": {
+            "__expr__": "parseJson(concat('{\"route\":\"', $.DecisionTable.dmnEvaluateOutput.items[1].result.results[1].route, '\",\"matchStatus\":\"', $.Mapper.matchStatus, '\",\"status\":\"ROUTED\"}'))"
+          }
         }
       },
       "attributes": {}
